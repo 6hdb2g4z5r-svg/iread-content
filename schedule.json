@@ -4865,6 +4865,159 @@
    ],
    "publish_at": "2026-12-25T11:15:00+00:00",
    "title": "Pack · Body Language"
+  },
+  {
+   "id": "story-2026-12-26-hf-heal-and-breathe",
+   "kind": "story",
+   "media": [
+    "stories/2026-12-26-hf-heal-and-breathe.jpg"
+   ],
+   "publish_at": "2026-12-26T11:15:00+00:00",
+   "title": "Pack · Heal & Breathe"
+  },
+  {
+   "id": "story-2026-12-26-hf-zikola-ar",
+   "kind": "story",
+   "media": [
+    "stories/2026-12-26-hf-zikola-ar.jpg"
+   ],
+   "publish_at": "2026-12-26T13:15:00+00:00",
+   "title": "Pack · أرض زيكولا 2 و 3"
+  },
+  {
+   "id": "story-2026-12-27-hf-nouveau-depart",
+   "kind": "story",
+   "media": [
+    "stories/2026-12-27-hf-nouveau-depart.jpg"
+   ],
+   "publish_at": "2026-12-27T11:15:00+00:00",
+   "title": "Pack · Nouveau départ"
+  },
+  {
+   "id": "story-2026-12-27-hf-taafi-ar-2",
+   "kind": "story",
+   "media": [
+    "stories/2026-12-27-hf-taafi-ar-2.jpg"
+   ],
+   "publish_at": "2026-12-27T13:15:00+00:00",
+   "title": "Pack · تعافي النفس"
+  },
+  {
+   "id": "story-2026-12-28-hf-elif-shafak-en",
+   "kind": "story",
+   "media": [
+    "stories/2026-12-28-hf-elif-shafak-en.jpg"
+   ],
+   "publish_at": "2026-12-28T11:15:00+00:00",
+   "title": "Pack · Elif Shafak"
+  },
+  {
+   "id": "story-2026-12-28-hf-thiqi-binafsik-ar",
+   "kind": "story",
+   "media": [
+    "stories/2026-12-28-hf-thiqi-binafsik-ar.jpg"
+   ],
+   "publish_at": "2026-12-28T13:15:00+00:00",
+   "title": "Pack · ثقي بنفسك"
+  },
+  {
+   "id": "story-2026-12-29-hf-read-people",
+   "kind": "story",
+   "media": [
+    "stories/2026-12-29-hf-read-people.jpg"
+   ],
+   "publish_at": "2026-12-29T11:15:00+00:00",
+   "title": "Pack · Read People Like a Book"
+  },
+  {
+   "id": "story-2026-12-29-hf-kingdom-of-the-wicked-ar",
+   "kind": "story",
+   "media": [
+    "stories/2026-12-29-hf-kingdom-of-the-wicked-ar.jpg"
+   ],
+   "publish_at": "2026-12-29T13:15:00+00:00",
+   "title": "Pack · ثلاثية مملكة الأشرار"
+  },
+  {
+   "id": "story-2026-12-30-hf-main-character-energy",
+   "kind": "story",
+   "media": [
+    "stories/2026-12-30-hf-main-character-energy.jpg"
+   ],
+   "publish_at": "2026-12-30T11:15:00+00:00",
+   "title": "Pack · Main Character Energy"
+  },
+  {
+   "id": "story-2026-12-30-hf-al-najah-box",
+   "kind": "story",
+   "media": [
+    "stories/2026-12-30-hf-al-najah-box.jpg"
+   ],
+   "publish_at": "2026-12-30T13:15:00+00:00",
+   "title": "Pack · النجاح"
+  },
+  {
+   "id": "story-2026-12-31-hf-stoicisme",
+   "kind": "story",
+   "media": [
+    "stories/2026-12-31-hf-stoicisme.jpg"
+   ],
+   "publish_at": "2026-12-31T11:15:00+00:00",
+   "title": "Pack · Stoïcisme & stratégie"
+  },
+  {
+   "id": "story-2026-12-31-hf-sharkawi-box",
+   "kind": "story",
+   "media": [
+    "stories/2026-12-31-hf-sharkawi-box.jpg"
+   ],
+   "publish_at": "2026-12-31T13:15:00+00:00",
+   "title": "Pack · أدهم شرقاوي"
+  },
+  {
+   "id": "story-2027-01-01-hf-love-stories-en",
+   "kind": "story",
+   "media": [
+    "stories/2027-01-01-hf-love-stories-en.jpg"
+   ],
+   "publish_at": "2027-01-01T11:15:00+00:00",
+   "title": "Pack · Love Stories"
+  },
+  {
+   "id": "story-2027-01-01-hf-khawla-hamdi-ar",
+   "kind": "story",
+   "media": [
+    "stories/2027-01-01-hf-khawla-hamdi-ar.jpg"
+   ],
+   "publish_at": "2027-01-01T13:15:00+00:00",
+   "title": "Pack · خولة حمدي"
+  },
+  {
+   "id": "story-2027-01-02-hf-rire-et-rougir",
+   "kind": "story",
+   "media": [
+    "stories/2027-01-02-hf-rire-et-rougir.jpg"
+   ],
+   "publish_at": "2027-01-02T11:15:00+00:00",
+   "title": "Pack · Rire & rougir"
+  },
+  {
+   "id": "story-2027-01-02-hf-modern-classics",
+   "kind": "story",
+   "media": [
+    "stories/2027-01-02-hf-modern-classics.jpg"
+   ],
+   "publish_at": "2027-01-02T13:15:00+00:00",
+   "title": "Pack · Modern Classics"
+  },
+  {
+   "id": "story-2027-01-03-hf-freida-mcfadden-en",
+   "kind": "story",
+   "media": [
+    "stories/2027-01-03-hf-freida-mcfadden-en.jpg"
+   ],
+   "publish_at": "2027-01-03T11:15:00+00:00",
+   "title": "Pack · Freida McFadden"
   }
  ]
 }
