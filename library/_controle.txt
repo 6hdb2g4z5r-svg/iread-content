@@ -159,3 +159,15 @@
 27/11 | reel #1022503 (06/12) | المتمرد X : vidéo = une page au stylo, aucune couverture (cover_url vide) | signalé
 27/11 | reel #1058789 (07/12, proposé) | 3e reel sur أحببت وغدًا (22/11, 27/11) | signalé
 27/11 | reel #1058790 (08/12, proposé) | Lights Out : vidéo de 6 livres dont Hunting Adeline (non vendu), Caught Up (Navessa Allen ≠ Liz Tomforde du site), Twisted (reel le 28/11), texte incrusté | signalé
+30/11 | post-2026-12-06-fan-al-lamubalat-ar | فن اللامبالاة en rupture (fan-al-lamubalat-ar : stock 0) | retiré
+30/11 | story-2026-12-03-5 | pack ACOTAR 1 to 5 : A Court of Thorns and Roses en rupture | retiré, remplacé par story-2026-12-03-6 (pack حجر الشمس, à valider)
+30/11 | story-2026-12-09-3 | duel Hunger Games ou ACOTAR : A Court of Thorns and Roses en rupture (et mise en page vide) | retiré, remplacé par story-2026-12-09-6 (pack مملكة البلاغة, à valider)
+30/11 | post-2026-12-07-pack-hopeless-novellas | 2 posts d'affilée (Part of Your World 16:30 → Hopeless 17:30, aucune story entre) | déplacé 07/12 21:25
+30/11 | post-2026-12-09-pack-dark-romance-en | 2 posts d'affilée (For One More Day 16:30 → Dark Romance 17:30) | déplacé 09/12 21:25
+30/11 | post-2026-12-06-maybe-someday / post-2026-12-06-pack-addicted | photos IA voisines (Boys of Tommen 05/12 21:25 → Addicted 06/12) | heures échangées (Maybe Someday 13:30, Addicted 16:30)
+30/11 | story-2026-12-08-hf-al-hamdan-box | même pack أحمد آل حمدان deux fois le 08/12 (11:15 et 22:15) | échangée avec story-2026-12-12-hf-career-boost (08/12 ↔ 12/12 11:15)
+30/11 | post-2026-12-12-pack-throne-of-glass-5-8 | légende : « dragons' riders » (il n'y a pas de dragons dans la saga) | corrigé en « witches riding wyverns »
+30/11 | 03, 04, 05/12 | aucun post du fil ni post de pack | ajoutés à valider : packs Hunger Games (03/12 21:25), Blue Lock (04/12 21:25), Boys of Tommen (05/12 21:25), photos Higgsfield existantes
+30/11 | story-2026-12-11-2 / story-2026-12-12-2 | stories extrait (الليالي البيضاء, Miracle Morning) avec grande bande vide | signalé
+30/11 | reel #1156170 (09/12) | Twisted Love : déjà en reel le 23/11 (+ Twisted 24/11 et 28/11), texte incrusté d'un autre compte | signalé
+30/11 | post-2026-11-30-black-friday-art | أحببت وغدًا : reel #1058789 prévu le 07/12 (3e reel) ; exception Black Friday | signalé, non retiré
