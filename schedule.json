@@ -3653,6 +3653,15 @@
    "title": "Pack · Playing for Keeps"
   },
   {
+   "id": "story-2026-11-30-stock-mvmt",
+   "kind": "story",
+   "media": [
+    "stories/2026-11-30-stock-mvmt.jpg"
+   ],
+   "publish_at": "2026-11-30T20:30:00+00:00",
+   "title": "Pack · Mieux vivre, mieux travailler"
+  },
+  {
    "id": "post-2026-11-30-pack-frissons-ar",
    "kind": "post",
    "media": [
@@ -3702,6 +3711,15 @@
    "title": "مقتطف · الجلاد تحت جلدي"
   },
   {
+   "id": "story-2026-12-01-stock-taafi",
+   "kind": "story",
+   "media": [
+    "stories/2026-12-01-stock-taafi.jpg"
+   ],
+   "publish_at": "2026-12-01T14:15:00+00:00",
+   "title": "Pack · تعافٍ نفسي"
+  },
+  {
    "id": "story-2026-12-01-3",
    "kind": "story",
    "media": [
@@ -3737,6 +3755,15 @@
    ],
    "publish_at": "2026-12-01T19:30:00+00:00",
    "title": "Pack · Musso Addict"
+  },
+  {
+   "id": "story-2026-12-01-stock-aql",
+   "kind": "story",
+   "media": [
+    "stories/2026-12-01-stock-aql.jpg"
+   ],
+   "publish_at": "2026-12-01T20:45:00+00:00",
+   "title": "Pack · عقل وقلب"
   },
   {
    "id": "story-2026-12-01-5",
@@ -3777,6 +3804,15 @@
    "title": "Extrait · Talk Like TED"
   },
   {
+   "id": "story-2026-12-02-stock-mvmt-b",
+   "kind": "story",
+   "media": [
+    "stories/2026-12-02-stock-mvmt-b.jpg"
+   ],
+   "publish_at": "2026-12-02T14:15:00+00:00",
+   "title": "Pack · Mieux vivre, mieux travailler"
+  },
+  {
    "id": "story-2026-12-02-3",
    "kind": "story",
    "media": [
@@ -3814,6 +3850,15 @@
    "title": "Pack · Albert Camus"
   },
   {
+   "id": "story-2026-12-02-stock-taafi-b",
+   "kind": "story",
+   "media": [
+    "stories/2026-12-02-stock-taafi-b.jpg"
+   ],
+   "publish_at": "2026-12-02T20:45:00+00:00",
+   "title": "Pack · تعافٍ نفسي"
+  },
+  {
    "id": "story-2026-12-02-5",
    "kind": "story",
    "media": [
@@ -3848,6 +3893,15 @@
    ],
    "publish_at": "2026-12-03T12:45:00+00:00",
    "title": "مقتطف · رسائل من النبي ﷺ"
+  },
+  {
+   "id": "story-2026-12-03-stock-aql-b",
+   "kind": "story",
+   "media": [
+    "stories/2026-12-03-stock-aql-b.jpg"
+   ],
+   "publish_at": "2026-12-03T14:15:00+00:00",
+   "title": "Pack · عقل وقلب"
   },
   {
    "id": "story-2026-12-03-3",
