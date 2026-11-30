@@ -396,6 +396,75 @@ def story_pack_photo(photo_path, title, books, out, kicker="Pack", lang="fr", ct
     return save(img, out)
 
 
+# ── Versions « plein écran » (agent contenu, 30/11/2026) : règle d'Amine du 19/11 (livres ≥ 65 % de la hauteur, pas de bande vide > 190 px)
+def story_extract_full(cover_path, page_path, title, author, out, box=None, kicker="Extrait", cta="Commande en DM", lang="fr"):
+    """Comme story_extract, mais la couverture grandit quand la page est courte et le bloc est centré verticalement."""
+    page = load(page_path)
+    if box:
+        W, H = page.size; page = page.crop((int(box[0] * W), int(box[1] * H), int(box[2] * W), int(box[3] * H)))
+    top, bot = 260, 1650            # zone utile (pill du haut à 200, CTA + pied sous bot)
+    tmp = Image.new("RGB", (SW, SH)); dd = ImageDraw.Draw(tmp)
+    th = draw_block(dd, SW // 2, 0, title, "serif", 50, 600, INK, 900, max_lines=2)
+    th = draw_block(dd, SW // 2, th + 4, author, "sans", 28, 400, MUTED, 900, max_lines=1)
+    pg = fit(page, 960, 900)
+    ch = int(min(760, max(430, (bot - top) - th - pg.height - 40 - 50)))
+    cov = fit(load(cover_path), int(ch / 1.5) + 40, ch)
+    total = cov.height + 40 + th + 50 + pg.height
+    if total > bot - top:            # page très haute : on la réduit
+        pg = fit(page, 960, max(300, bot - top - cov.height - 40 - th - 50))
+        total = cov.height + 40 + th + 50 + pg.height
+    y0 = top + max(0, (bot - top - total) // 2)
+    img = Image.new("RGB", (SW, SH), CREAM)
+    d = ImageDraw.Draw(img)
+    pill(img, SW // 2, min(200, y0 - 60), kicker)
+    shadow_paste(img, cov, ((SW - cov.width) // 2, y0), radius=6)
+    y = y0 + cov.height + 40
+    y = draw_block(d, SW // 2, y, title, "serif", 50, 600, INK, 900, max_lines=2)
+    y = draw_block(d, SW // 2, y + (22 if is_ar(title) else 4), author, "sans", 28, 400, MUTED, 900, max_lines=1)
+    py = y + 50
+    shadow_paste(img, pg, ((SW - pg.width) // 2, py), radius=14)
+    by = pill(img, SW // 2, min(SH - 170, py + pg.height + 70), cta)
+    draw_center(d, SW // 2, by + 34, foot_for(lang), tfont(foot_for(lang), "sans", 23, 500), MUTED)
+    return save(img, out)
+
+
+def story_duel(cover_a, cover_b, question, sub, out, cta="Réponds en message", kicker="A ou B ?", lang="fr"):
+    """Duel A/B plein écran : deux couvertures en cascade (mise en page validée des packs), pastilles A et B."""
+    img = Image.new("RGB", (SW, SH), BEIGE)
+    d = ImageDraw.Draw(img)
+    pill(img, SW // 2, 215, kicker, bg=NAVY, fg=WHITE)
+    y = draw_block(d, SW // 2, 262, question, "serif", 70, 600, INK, 960, max_lines=2)
+    y = draw_block(d, SW // 2, y + 10, sub, "sans", 30, 400, MUTED, 960, max_lines=2)
+    boxes = _pack_boxes(2, "cascade", int(y) + 40, 1600)
+    for i, (c, (x, yy, w, h, r)) in enumerate(zip((cover_a, cover_b), boxes)):
+        im = load(c); _place(img, im, (x, yy, w, h), r)
+        cv = fit(im, int(w), int(h)); px = int(x + (w - cv.width) // 2); pyy = int(yy + (h - cv.height) // 2)
+        cx, cy = (min(SW - 70, px + cv.width + 90), pyy + 120) if i == 0 else (max(70, px - 90), pyy + cv.height - 120)   # pastilles hors des couvertures
+        d.ellipse([cx - 52, cy - 52, cx + 52, cy + 52], fill=NAVY, outline=WHITE, width=5)
+        draw_center(d, cx, cy - 32, "AB"[i], font("serif", 58, 700), WHITE)
+    draw_center(d, SW // 2, 1640, cta, tfont(cta, "sans", 30, 600), INK)
+    line = foot_for(lang)
+    draw_center(d, SW // 2, 1700, line, tfont(line, "sans", 23, 500), MUTED)
+    return save(img, out)
+
+
+def story_cover_full(cover_path, title, author, tagline, out, kicker="Coup de cœur", cta="Commande en DM", lang="fr"):
+    """Coup de cœur plein écran : couverture en très grand."""
+    img = Image.new("RGB", (SW, SH), BEIGE)
+    d = ImageDraw.Draw(img)
+    pill(img, SW // 2, 215, kicker)
+    cv = fit(load(cover_path), 860, 1130)
+    shadow_paste(img, cv, ((SW - cv.width) // 2, 275), radius=6)
+    y = 275 + cv.height + 40
+    y = draw_block(d, SW // 2, y, title, "serif", 56, 600, INK, 940, max_lines=1)
+    y = draw_block(d, SW // 2, y + 4, author, "sans", 28, 400, MUTED, 920, max_lines=1)
+    if tagline:
+        y = draw_block(d, SW // 2, y + 18, tagline, "serif-i", 32, 400, INK, 920, max_lines=2)
+    by = pill(img, SW // 2, min(SH - 175, y + 60), cta)
+    draw_center(d, SW // 2, by + 34, foot_for(lang), tfont(foot_for(lang), "sans", 23, 500), MUTED)
+    return save(img, out)
+
+
 # ───────────────────────────── POSTS 1080x1350 ─────────────────────────────
 
 def post_photo(photo_path, out, cy=0.5):
