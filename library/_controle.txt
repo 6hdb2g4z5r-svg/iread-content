@@ -183,3 +183,9 @@
 02/12 | story-2026-12-02-stock-taafi-b | 20:45 UTC dans le créneau reels | déplacée à 21:25 UTC
 02/12 | reel #1253023 | جلسات نفسية déjà carrousel du fil le 01/12 (et 27/10), vidéo d'un autre compte (alkhalad_library) | signalé à Amine
 02/12 | reel #802350 | échec 01/12 20:30 : « The Instagram account is restricted » | signalé à Amine
+04/12 | post-2026-12-16-pack-sharkawi-box | doublon fil : رسائل من القرآن posté le 23/10 (post + pack Rasail) et en reel les 07/11 et 25/11 | retiré
+04/12 | post-2026-12-16-pack-cote-obscur | nouveau post de pack (My Dark Romeo + Does It Hurt?, jamais publiés, photo HF existante comparée aux couvertures) | ajouté à 21:25, à valider
+04/12 | story-2026-12-17-3 | duel Chanson douce / L'Attentat : « ? » seul sur une ligne (titre et sous-titre) | refaite au même chemin (« Lequel ce soir ? »)
+04/12 | post-2026-12-16-betting-on-you | slide 2 : ligne coupée en haut de la page | recadrée au même chemin (paragraphe entier)
+04/12 | reel #1347579 | Twisted Love 3e reel (09/12 #1156170, 23/11), pseudo Sammywithbooks sur toute la vidéo, aucune couverture | signalé à Amine
+04/12 | reel #1352890 | جسمك يتذكر كل شيء : vidéo d'un autre compte, texte incrusté, autres livres visibles, 1re image sans couverture | signalé à Amine
