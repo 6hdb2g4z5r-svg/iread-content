@@ -270,7 +270,7 @@ Little Liar | skip
 The Sacrifice | skip
 The Sinner | partiel
 After Dark | partiel
-All Your Perfects | partiel
+All Your Perfects | ok
 Babel | partiel
 Believe Me | partiel
 Betting on You | partiel
@@ -287,3 +287,24 @@ Et tu trouveras le trésor qui dort en toi | skip
 القلعة | skip
 حقل التفاح (متلازمة فريجولي 2) | skip
 لماذا ننام | partiel
+كفر الطماعين والعلم نورن | skip
+أسرار الدعاء: فاستجاب له ربه | partiel
+للرجال فقط: مبادئ للتعامل مع النساء | skip
+أزمة تعلق | skip
+جريمة في رأس السيد هود | skip
+أسرار سورة البقرة: أخذها بركة | skip
+عيادة نفسية من داخل غرفتك | skip
+علمتني سورة البقرة | skip
+100 مليون عميل محتمل | skip
+لماذا يسيء أبناؤنا التصرف؟ وماذا نفعل حيال ذلك؟ | skip
+العمل من المنزل: كيف تجعل الوضع الجديد يعمل لمصلحتك | skip
+علمتني آية | partiel
+السماح بالرحيل: الطريق نحو التسليم | partiel
+Ecstasy: 65 Days in the Midst of Darkness | partiel
+The Art of Laziness | ok
+Napoleon Hill's Golden Rules | partiel
+I Missed a Prayer | skip
+Regard sur le Maroc de Mohammed VI | skip
+Set on You | skip
+The Dry | skip
+Does It Hurt? | ok
