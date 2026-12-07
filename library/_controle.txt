@@ -189,3 +189,13 @@
 04/12 | post-2026-12-16-betting-on-you | slide 2 : ligne coupée en haut de la page | recadrée au même chemin (paragraphe entier)
 04/12 | reel #1347579 | Twisted Love 3e reel (09/12 #1156170, 23/11), pseudo Sammywithbooks sur toute la vidéo, aucune couverture | signalé à Amine
 04/12 | reel #1352890 | جسمك يتذكر كل شيء : vidéo d'un autre compte, texte incrusté, autres livres visibles, 1re image sans couverture | signalé à Amine
+07/12 | post-2026-12-18-pack-thrillers-psy-ar | doublon fil : الخادمة posté le 04/11, المريضة الصامتة en reel le 13/11 | retiré
+07/12 | post-2026-12-19-pack-amr-abdelhamid-box | doublon fil : وادي الذئاب المنسية posté le 02/11 | retiré (19/12 sans post de pack)
+07/12 | post-2026-12-18-pack-plot-twists | nouveau post de pack (Yellowface + We Fell Apart + If We Were Villains, jamais publiés, photo HF existante comparée aux couvertures) | ajouté à 21:25, à valider
+07/12 | post-2026-12-18-believe-me | slide 1 : édition UK (titre en lettres serif) alors que le site montre l'édition US (« ME » rose, « A Shatter Me novella ») ; même illustration, page correcte | gardé, signalé à Amine
+07/12 | reel #1458501 | المتمرد X déjà en reel le 06/12 ; planche de logos de marques (Volvo, Iveco, Case…) visible ; aucune couverture | signalé à Amine
+07/12 | reel #1458502 / #1573555 | رسائل من القرآن deux fois (14 et 17/12), déjà reels 07/11 et 25/11 ; aucune couverture | signalé à Amine
+07/12 | reel #1547003 | إلى المنكسرة قلوبهم déjà carrousel du fil le 04/12 | signalé à Amine
+07/12 | reel #1573554 | King of Wrath déjà en reel le 04/12 (+ Kings of Sin le 05/12) | signalé à Amine
+07/12 | reel #1574146 | vidéo = The Boyfriend, The Crash, The Witch… (non vendus) ; légende cite 4 livres absents de la vidéo ; Never Lie déjà en reel | signalé à Amine
+07/12 | reel #1352890 | جسمك يتذكر كل شيء publié en carrousel le 06/12 : le reel du 12/12 devient un doublon | signalé à Amine
