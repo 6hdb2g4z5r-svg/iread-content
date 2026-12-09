@@ -199,3 +199,10 @@
 07/12 | reel #1573554 | King of Wrath déjà en reel le 04/12 (+ Kings of Sin le 05/12) | signalé à Amine
 07/12 | reel #1574146 | vidéo = The Boyfriend, The Crash, The Witch… (non vendus) ; légende cite 4 livres absents de la vidéo ; Never Lie déjà en reel | signalé à Amine
 07/12 | reel #1352890 | جسمك يتذكر كل شيء publié en carrousel le 06/12 : le reel du 12/12 devient un doublon | signalé à Amine
+09/12 | post-2026-12-20-ego-is-the-enemy | doublon fil : Ego Is the Enemy dans le post Black Friday EN du 28/11 (< 60 j) | retiré
+09/12 | post-2026-12-20-mutalazimat-frigoli | slide 1 : couverture coupée par le bord (titre tronqué) ; aucune autre photo correcte (autre livre + marque, logo de café) | retiré, photo demandée
+09/12 | post-2026-12-22-pack-classiques-monde-ar | doublon fil : الخيميائي dans le post Black Friday AR du 28/11 | retiré ; aucun pack de remplacement (packs AR/FR tous en doublon, Off-Campus KIE inutilisable)
+09/12 | post-2026-12-25-lights-out | reel Lights Out publié le 08/12 (reel prioritaire) ; hors périmètre, retiré d'avance | retiré
+09/12 | post-2026-12-24-zero-to-one | doublon fil : Zero to One dans le post Black Friday EN du 29/11 ; hors périmètre, retiré d'avance | retiré
+09/12 | 11, 19, 20, 21, 22/12 | aucun post de pack ; 13–22/12 seulement 2 stories pack par jour | signalé à C
+09/12 | reels #1156170 #1347579 #1253023 #1352890 #1458501 #1458502 #1573555 #1547003 #1573554 #1574146 | problèmes du 07/12 toujours présents (tous validés) | signalé à Amine
