@@ -94,7 +94,7 @@ Le Roi du silence | ok-kie
 الخادمة | ok-kie
 L'Obstacle est le chemin | ok-kie
 المريضة الصامتة | ok
-متلازمة فريجولي | partiel
+متلازمة فريجولي | skip
 La Femme de ménage voit tout | ok-kie
 The Perfect Son | partiel
 ياسمين أبيض | ok-kie
@@ -228,8 +228,8 @@ $100M Money Models | partiel
 جثة لذيذة | partiel
 لا تكذب أبدًا | partiel
 Why We Sleep | partiel
-Think and Grow Rich | partiel
-How to Win Friends and Influence People | partiel
+Think and Grow Rich | skip
+How to Win Friends and Influence People | skip
 جسمك يتذكر كل شيء | partiel
 The Song of Achilles | partiel
 Book Lovers | partiel
@@ -308,3 +308,25 @@ Regard sur le Maroc de Mohammed VI | skip
 Set on You | skip
 The Dry | skip
 Does It Hurt? | ok
+الداء والدواء | partiel
+ثلاثية غرناطة | partiel
+عدّاء الطائرة الورقية | partiel
+ألف شمس ساطعة | partiel
+The Laws of Human Nature | partiel
+Breaking the Habit of Being Yourself | partiel
+As Long as the Lemon Trees Grow | partiel
+Le corps n'oublie rien | skip
+موت قريب: قوة الدماء 1 | skip
+الغريب | skip
+نقد العقل العملي | skip
+الحاج مراد | skip
+من رحمي ولدتُ رجلًا | skip
+لن يكسرني رجل | skip
+تحت مسمّى الرجولة | skip
+الحياة ليست رجلًا! | skip
+رياض الصالحين | skip
+روح المال | skip
+الرحيق المختوم | skip
+Rompre avec soi-même | skip
+005 | skip
+لحن الخوف والصمت | skip
