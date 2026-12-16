@@ -5673,7 +5673,7 @@
     "stories/2026-12-25-4.jpg"
    ],
    "publish_at": "2026-12-25T18:30:00+00:00",
-   "title": "Twisted"
+   "title": "Pack · Twisted"
   },
   {
    "id": "story-2026-12-26-1",
@@ -5800,13 +5800,13 @@
    "title": "مقتطف · ألف شمس ساطعة"
   },
   {
-   "id": "story-2026-12-27-3",
+   "id": "story-2026-12-27-3-v2",
    "kind": "story",
    "media": [
-    "stories/2026-12-27-3.jpg"
+    "stories/2026-12-27-3-v2.jpg"
    ],
    "publish_at": "2026-12-27T15:45:00+00:00",
-   "title": "Samarcande ou Le Rocher de Tanios ?"
+   "title": "Léon l'Africain ou Le Rocher de Tanios ?"
   },
   {
    "id": "post-2026-12-27-la-chute",
@@ -5876,13 +5876,13 @@
    "title": "Extrait · Atomic Habits"
   },
   {
-   "id": "story-2026-12-28-3",
+   "id": "story-2026-12-28-3-v2",
    "kind": "story",
    "media": [
-    "stories/2026-12-28-3.jpg"
+    "stories/2026-12-28-3-v2.jpg"
    ],
    "publish_at": "2026-12-28T15:45:00+00:00",
-   "title": "Coup de cœur · La Boîte à merveilles"
+   "title": "Coup de cœur · La Librairie de Téhéran"
   },
   {
    "id": "post-2026-12-28-the-art-of-spending-money",

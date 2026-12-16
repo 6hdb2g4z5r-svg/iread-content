@@ -1,0 +1,179 @@
+[
+ {
+  "id": "story-2026-12-17-1",
+  "kind": "story",
+  "title": "نار بلا شرار",
+  "slides": [
+   {
+    "fn": "story_cover_full",
+    "args": {
+     "cover_path": "couvertures/nar-bila-sharar.jpg",
+     "title": "نار بلا شرار",
+     "author": "د. خولة حمدي",
+     "tagline": "الجزء الثالث من ثلاثية حجر الشمس",
+     "kicker": "قراءة اليوم",
+     "cta": "متوفر على iread.ma",
+     "lang": "ar"
+    }
+   }
+  ],
+  "publish_at": "2026-12-17T10:00:00+00:00"
+ },
+ {
+  "id": "story-2026-12-18-2",
+  "kind": "story",
+  "title": "Extrait · The Stranger",
+  "slides": [
+   {
+    "fn": "story_extract_full",
+    "args": {
+     "cover_path": "couvertures/the-stranger.jpg",
+     "page_path": "photos/The Stranger/the-stranger-page-3-redresse.jpg",
+     "title": "The Stranger",
+     "author": "Albert Camus",
+     "kicker": "Excerpt",
+     "cta": "Order via DM",
+     "lang": "en",
+     "box": [
+      0.1,
+      0.345,
+      0.91,
+      0.685
+     ]
+    }
+   }
+  ],
+  "publish_at": "2026-12-18T14:00:00+00:00"
+ },
+ {
+  "id": "story-2026-12-20-4",
+  "kind": "story",
+  "title": "The Deal",
+  "slides": [
+   {
+    "fn": "story_photo",
+    "args": {
+     "photo_path": "photos/The Deal/the-deal-aesthetic-5.jpg",
+     "title": "The Deal",
+     "kicker": "Tonight's read",
+     "cta": "Available on iread.ma",
+     "lang": "en"
+    }
+   }
+  ],
+  "publish_at": "2026-12-20T18:30:00+00:00"
+ },
+ {
+  "id": "story-2026-12-25-4",
+  "kind": "story",
+  "title": "Pack · Twisted",
+  "slides": [
+   {
+    "fn": "story_pack",
+    "args": {
+     "cover_paths": [
+      "couvertures/twisted-love.jpg",
+      "couvertures/twisted-games.jpg",
+      "couvertures/twisted-hate.jpg",
+      "couvertures/twisted-lies.jpg"
+     ],
+     "title": "Twisted",
+     "sub": "Ana Huang · 4 books",
+     "lang": "en",
+     "cta": "Order via DM or on iread.ma",
+     "layout": "grille"
+    }
+   }
+  ],
+  "publish_at": "2026-12-25T18:30:00+00:00"
+ },
+ {
+  "id": "story-2026-12-27-3-v2",
+  "kind": "story",
+  "title": "Léon l'Africain ou Le Rocher de Tanios ?",
+  "slides": [
+   {
+    "fn": "story_duel",
+    "args": {
+     "cover_a": "couvertures/leon-l-africain.jpg",
+     "cover_b": "couvertures/le-rocher-de-tanios.jpg",
+     "question": "Léon l'Africain ou Le Rocher de Tanios ?",
+     "sub": "Deux voyages signés Amin Maalouf. Lequel ouvrez-vous ce soir ?",
+     "cta": "Réponds en message",
+     "kicker": "A ou B ?",
+     "lang": "fr"
+    }
+   }
+  ],
+  "publish_at": "2026-12-27T15:45:00+00:00"
+ },
+ {
+  "id": "story-2026-12-28-3-v2",
+  "kind": "story",
+  "title": "Coup de cœur · La Librairie de Téhéran",
+  "slides": [
+   {
+    "fn": "story_cover_full",
+    "args": {
+     "cover_path": "couvertures/la-librairie-de-teheran.jpg",
+     "title": "La Librairie de Téhéran",
+     "author": "Marjan Kamali",
+     "tagline": "Téhéran, été 1953 : un premier amour né entre les rayons d'une librairie.",
+     "kicker": "Coup de cœur",
+     "cta": "Commande en DM",
+     "lang": "fr"
+    }
+   }
+  ],
+  "publish_at": "2026-12-28T15:45:00+00:00"
+ },
+ {
+  "id": "story-2026-12-28-4",
+  "kind": "story",
+  "title": "Believe Me",
+  "slides": [
+   {
+    "fn": "story_cover_full",
+    "args": {
+     "cover_path": "couvertures/believe-me-mafi.jpg",
+     "title": "Believe Me",
+     "author": "Tahereh Mafi",
+     "tagline": "A Shatter Me novella: the wedding, told by Warner.",
+     "kicker": "Tonight's read",
+     "cta": "Available on iread.ma",
+     "lang": "en"
+    }
+   }
+  ],
+  "publish_at": "2026-12-28T18:30:00+00:00"
+ },
+ {
+  "id": "post-2026-12-18-believe-me",
+  "kind": "carousel",
+  "slides": [
+   {
+    "fn": "post_photo",
+    "args": {
+     "photo_path": "photos/Believe Me/believe-me-mafi-aesthetic-5.jpg"
+    }
+   }
+  ],
+  "publish_at": "2026-12-18T12:00:00+00:00",
+  "title": "Believe Me"
+ },
+ {
+  "id": "post-2026-12-30-layla",
+  "kind": "carousel",
+  "slides": [
+   {
+    "fn": "post_photo",
+    "args": {
+     "photo_path": "photos/Layla/layla-aesthetic-3.jpg",
+     "cy": 0.4
+    }
+   }
+  ],
+  "publish_at": "2026-12-30T16:30:00+00:00",
+  "title": "Layla"
+ }
+]
