@@ -389,7 +389,8 @@ def story_pack_photo(photo_path, title, books, out, kicker="Pack", lang="fr", ct
     y = draw_block(d, SW // 2, 1400, title, "serif", 70, 600, WHITE, 960, max_lines=2)
     lab = n_label or ({"fr": f"{len(books)} livres", "en": f"{len(books)} books", "ar": f"{len(books)} كتب"}.get(lang, ""))
     line = " · ".join(books) if len(" · ".join(books)) < 90 else lab
-    y = draw_block(d, SW // 2, y + 4, line, "sans", 28, 400, (205, 210, 222), 960, max_lines=2)
+    # Titre arabe (Amiri) : les lettres descendantes (ي، ر، ح…) mordaient sur la liste des livres (contrôle E du 18/12)
+    y = draw_block(d, SW // 2, y + (30 if is_ar(title) else 4), line, "sans", 28, 400, (205, 210, 222), 960, max_lines=2)
     pl = pack_line(lang)
     draw_center(d, SW // 2, max(y + 24, 1650), pl, tfont(pl, "sans", 27, 600), GOLD)
     pill(img, SW // 2, 1760, cta, bg=GOLD, fg=NAVY)

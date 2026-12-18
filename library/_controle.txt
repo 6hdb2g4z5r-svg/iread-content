@@ -232,3 +232,8 @@
 16/12 | reel #1898075 | لن يكسرني رجل 29/12 : livre, page et légende conformes | OK
 16/12 | reels #1898074 #1962966 | جمرة 28/12 (reel 03/11, BF 30/11, reel 20/12) ; الياقوت 30/12 (pack 28/11, reel 24/12), texte incrusté | signalé à Amine
 16/12 | 19–22/12, 24–30/12 | aucun post de pack ; 25/12 et 30/12 un seul post du fil | signalé à C
+18/12 | story-2026-12-18-hf-hassan-aourid-ar, story-2026-12-21-hf-classiques-monde-ar, story-2026-12-26-hf-zikola-ar, story-2026-12-29-hf-kingdom-of-the-wicked-ar, story-2026-12-31-hf-sharkawi-box | titre arabe (Amiri) qui mord sur la liste des livres (ي/ر/ح sur « 1984 », « القرآن », « المنكسرة ») | refaites au même chemin avec story_pack_photo (même photo, même texte) ; design.py : écart titre/liste porté à 30 px pour un titre arabe
+18/12 | post-2026-12-31-how-to-talk-to-anyone, post-2026-12-31-pack-rire-et-rougir + 6 stories du 31/12 | nouveaux dans le périmètre : couvertures conformes au site, pages lisibles, légendes conformes, pas de doublon (The Unhoneymooners posté le 31/10 = 61 jours) | OK
+18/12 | reel #2191267 (31/12) | vidéo = The Silent Patient, The Housemaid, Never Lie, Verity (archivé) avec texte incrusté d'un autre compte ; légende = 6 livres dont The Maidens, November 9, The Housemaid's Wedding absents de la vidéo, Verity absent de la légende ; Never Lie 3e reel (30/11, 02/12), The Silent Patient en reel le 29/11 | signalé à Amine
+18/12 | reels #1792863 (27/12) et #2194617 (05/01) | الحياة ليست رجلًا deux fois en 9 jours | signalé à Amine
+18/12 | 19–22/12, 24–30/12 | toujours aucun post de pack ; 19, 20, 24, 25, 30/12 un seul post du fil | signalé à C
