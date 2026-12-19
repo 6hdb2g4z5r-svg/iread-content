@@ -10,7 +10,6 @@ Le Monde de Sophie | photos d'ambiance de l'édition française Points (les 2 ph
 PACK | bonne-humeur | photo de pack à retenter (KIE a inventé les couvertures) | 2026-11-02
 PACK | plot-twists | photo de pack à retenter (KIE : We Were Liars, texte déformé, 2 échecs) | 2026-11-02
 What Every Body Is Saying | page surlignée demandée pour carrousel (slide 2) | 2026-11-02
-Fix Her Up | page surlignée demandée pour carrousel (slide 2) ; page-1 écartée, c'était It Happened One Summer | 2026-11-02
 Les amants de Casablanca | page réelle manquante (post du 2026-11-02) | 2026-11-02
 قنديشة: اللعنة المدفونة | page réelle manquante (post du 2026-11-02) | 2026-11-02
 وادي الذئاب المنسية | page réelle manquante (post du 2026-11-02) | 2026-11-02
@@ -58,13 +57,7 @@ PACK | deep-focus | KIE raté 2 fois (textes de couverture inventés, citation f
 PACK | plot-twists | KIE raté 2 fois (micro-textes faux ; puis 2 livres de dos seulement) | 2026-11-23
 PACK | career-boost | KIE raté 1 fois (couvertures réinventées : Six Thinking Hats et Limitless faux) ; à retenter avec décor plus simple | 2026-11-23
 Plus rien ne pourra me blesser | vraie page lisible (2 photos de couverture, aucune page) | 2026-11-23
-Fix Her Up | 2e vraie page lisible et sans juron (page-1 seule) | 2026-11-23
 Samarcande | photo de couverture (Livre de Poche du site) + vraie page | 2026-11-23
 PACK | power-moves | photo Higgsfield existante : montre de marque au premier plan, 2 livres sur 3 par la tranche → nouvelle photo sans marque, 3 couvertures visibles | 2026-12-07
 PACK | off-campus | photo KIE pack-1 inutilisable (titres coupés, textes inventés) → nouvelle photo, 5 couvertures entières | 2026-12-09
-Shoe Dog | photo de couverture ENTIÈRE de l'édition du site (titre gris, swoosh rouge) : aesthetic-1 coupée en haut, aesthetic-2/3/4 = autre édition (titre doré) ; 4 vraies pages OK | 2026-12-14
-ألف شمس ساطعة | photo de couverture entière (la seule photo coupe le bord gauche du livre) ; page OK | 2026-12-14
-Fix Her Up | vraie page lisible, entière et sans juron (page-2 : coupée par le pouce, « Holy shit ») | 2026-12-14
-ثلاثية غرناطة | صفحة حقيقية واضحة (2 photos de couverture OK, aucune page) | 2026-12-14
 قوانين التحرر من الصراع النفسي | صفحة حقيقية واضحة (2 photos de couverture OK, aucune page) | 2026-12-14
-La Boîte à merveilles | photo de couverture nette de l'édition du site (image du site = 217 px ; library/couvertures/la-boite-a-merveilles.jpg porte un pseudo de vendeur : ne pas l'utiliser) | 2026-12-16

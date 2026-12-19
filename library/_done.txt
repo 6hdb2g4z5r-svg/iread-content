@@ -7,7 +7,7 @@ Deep Work | skip
 Does It Hurt | ok
 Ego Is the Enemy | ok
 Fearless | ok
-Fix Her Up | ok
+Fix Her Up | partiel
 Good Vibes, Good Life | ok
 Healing Is the New High | ok
 How to Stop Worrying and Start Living | ok
@@ -330,3 +330,28 @@ Le corps n'oublie rien | skip
 Rompre avec soi-même | skip
 005 | skip
 لحن الخوف والصمت | skip
+في قلبي أنثى عبرية | partiel
+Not Quite Dead Yet | skip
+The Count of Monte Cristo | ok
+Gulliver's Travels | partiel
+Jane Eyre | partiel
+Wuthering Heights | partiel
+East of Eden | partiel
+قوة الآن | skip
+لج (ملحمة البحور السبعة 1) | partiel
+بيتشيني | partiel
+سيرة حمار | skip
+The Power | partiel
+The Fault in Our Stars | partiel
+Burn After Writing | partiel
+L'Art subtil de s'en foutre | partiel
+Norwegian Wood | partiel
+We'll Always Have Summer | partiel
+The Definitive Book of Body Language | partiel
+How Successful People Think | partiel
+Spectacular | partiel
+أبو الهول | skip
+ليطمئن قلبي | partiel
+يسمعون حسيسها | skip
+الجريمة والعقاب (الجزءان 1 و2) | skip
+مجرة الرعب | skip
