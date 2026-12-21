@@ -1,0 +1,160 @@
+[
+ {
+  "id": "post-2026-12-21-miracle-morning",
+  "slide": 2,
+  "fn": "post_page",
+  "args": {
+   "page_path": "photos/Miracle Morning/miracle-morning-page-4.jpg",
+   "box": [
+    0,
+    0.36,
+    1,
+    1
+   ]
+  },
+  "out": "posts/2026-12-21-miracle-morning/2.jpg"
+ },
+ {
+  "id": "post-2026-12-21-saykolojiyat-al-mal",
+  "slide": 2,
+  "fn": "post_page",
+  "args": {
+   "page_path": "photos/سيكولوجية المال/saykolojiyat-al-mal-page-1-nettoyee.jpg"
+  },
+  "out": "posts/2026-12-21-saykolojiyat-al-mal/2.jpg"
+ },
+ {
+  "id": "post-2026-12-28-the-art-of-spending-money",
+  "slide": 1,
+  "fn": "post_photo",
+  "args": {
+   "photo_path": "photos/The Art of Spending Money/the-art-of-spending-money-aesthetic-1.jpg"
+  },
+  "out": "posts/2026-12-28-the-art-of-spending-money/1.jpg"
+ },
+ {
+  "id": "story-2026-12-23-3",
+  "slide": 1,
+  "fn": "story_duel",
+  "args": {
+   "cover_a": "couvertures/sama-bila-diya.jpg",
+   "cover_b": "couvertures/ayna-al-mafar.jpg",
+   "question": "سماء بلا ضياء أم أين المفر؟",
+   "sub": "روايتان لخولة حمدي، بأيهما تبدأ؟",
+   "cta": "أجب في رسالة",
+   "kicker": "أيّهما تختار؟",
+   "lang": "ar"
+  },
+  "out": "stories/2026-12-23-3.jpg"
+ },
+ {
+  "id": "story-2026-12-29-3",
+  "slide": 1,
+  "fn": "story_duel",
+  "args": {
+   "cover_a": "couvertures/quarante-regles-de-l-amour-ar.jpg",
+   "cover_b": "couvertures/l-alchimiste-ar.jpg",
+   "question": "قواعد العشق الأربعون أم الخيميائي؟",
+   "sub": "روايتان عن الرحلة والبحث عن الذات، بأيهما تبدأ؟",
+   "cta": "أجب في رسالة",
+   "kicker": "أيّهما تختار؟",
+   "lang": "ar"
+  },
+  "out": "stories/2026-12-29-3.jpg"
+ },
+ {
+  "id": "story-2027-01-01-1",
+  "slide": 1,
+  "fn": "story_photo",
+  "args": {
+   "photo_path": "photos/عدّاء الطائرة الورقية/adda-al-taira-al-waraqiya-aesthetic-2.jpg",
+   "title": "عدّاء الطائرة الورقية",
+   "kicker": "قراءة اليوم",
+   "cta": "متوفر على iread.ma",
+   "lang": "ar"
+  },
+  "out": "stories/2027-01-01-1.jpg"
+ },
+ {
+  "id": "story-2027-01-01-4",
+  "slide": 1,
+  "fn": "story_cover_full",
+  "args": {
+   "cover_path": "couvertures/anatomy-a-love-story.jpg",
+   "title": "Anatomy: A Love Story",
+   "author": "Dana Schwartz",
+   "tagline": "Edinburgh, 1817: a girl who dreams of becoming a surgeon.",
+   "kicker": "Tonight's read",
+   "cta": "Available on iread.ma",
+   "lang": "en"
+  },
+  "out": "stories/2027-01-01-4.jpg"
+ },
+ {
+  "id": "story-2027-01-02-4",
+  "slide": 1,
+  "fn": "story_photo",
+  "args": {
+   "photo_path": "photos/Yellowface/yellowface-aesthetic-5.jpg",
+   "title": "Yellowface",
+   "kicker": "Tonight's read",
+   "cta": "Available on iread.ma",
+   "lang": "en"
+  },
+  "out": "stories/2027-01-02-4.jpg"
+ },
+ {
+  "id": "story-2026-12-30-hf-al-najah-box",
+  "slide": 1,
+  "fn": "story_pack_photo",
+  "args": {
+   "photo_path": "photos/PACK النجاح/al-najah-box-kie-pack-hf-1.jpg",
+   "title": "النجاح",
+   "books": [
+    "العادات السبع للناس الأكثر فعالية",
+    "كيف تكسب الأصدقاء وتؤثر في الناس",
+    "قوة عقلك الباطن"
+   ],
+   "kicker": "باقة",
+   "lang": "ar",
+   "cta": "اطلب عبر الرسائل أو على iread.ma"
+  },
+  "out": "stories/2026-12-30-hf-al-najah-box.jpg"
+ },
+ {
+  "id": "story-2026-12-28-hf-thiqi-binafsik-ar",
+  "slide": 1,
+  "fn": "story_pack_photo",
+  "args": {
+   "photo_path": "photos/PACK ثقي بنفسك/thiqi-binafsik-ar-kie-pack-hf-1.jpg",
+   "title": "ثقي بنفسك",
+   "books": [
+    "أنوثة طاغية",
+    "نظرية التغافل",
+    "أنت قوة مذهلة"
+   ],
+   "kicker": "باقة",
+   "lang": "ar",
+   "cta": "اطلب عبر الرسائل أو على iread.ma"
+  },
+  "out": "stories/2026-12-28-hf-thiqi-binafsik-ar.jpg"
+ },
+ {
+  "id": "story-2026-12-27-hf-taafi-ar-2",
+  "slide": 1,
+  "fn": "story_pack_photo",
+  "args": {
+   "photo_path": "photos/PACK تعافي النفس/taafi-ar-2-kie-pack-hf-1.jpg",
+   "title": "تعافي النفس",
+   "books": [
+    "أبي الذي أكره",
+    "علاقات خطرة",
+    "الجلاد تحت جلدي"
+   ],
+   "kicker": "باقة",
+   "lang": "ar",
+   "cta": "اطلب عبر الرسائل أو على iread.ma"
+  },
+  "out": "stories/2026-12-27-hf-taafi-ar-2.jpg"
+ }
+]

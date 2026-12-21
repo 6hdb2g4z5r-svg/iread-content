@@ -237,3 +237,17 @@
 18/12 | reel #2191267 (31/12) | vidéo = The Silent Patient, The Housemaid, Never Lie, Verity (archivé) avec texte incrusté d'un autre compte ; légende = 6 livres dont The Maidens, November 9, The Housemaid's Wedding absents de la vidéo, Verity absent de la légende ; Never Lie 3e reel (30/11, 02/12), The Silent Patient en reel le 29/11 | signalé à Amine
 18/12 | reels #1792863 (27/12) et #2194617 (05/01) | الحياة ليست رجلًا deux fois en 9 jours | signalé à Amine
 18/12 | 19–22/12, 24–30/12 | toujours aucun post de pack ; 19, 20, 24, 25, 30/12 un seul post du fil | signalé à C
+21/12 | post-2026-12-21-miracle-morning | slide 2 : ligne « R comme Reading » collée au bord gauche de la page | recadrée au même chemin sur les 2 citations entières
+21/12 | post-2026-12-21-saykolojiyat-al-mal | slide 2 : coin noir en bas à gauche | refaite au même chemin (source nettoyée saykolojiyat-al-mal-page-1-nettoyee.jpg)
+21/12 | post-2026-12-28-the-art-of-spending-money | slide 1 : mention lisible « Only for sale in the Indian subcontinent » sur la couverture (aesthetic-2) | refaite au même chemin (aesthetic-1, livre entier) ; ne plus utiliser aesthetic-2
+21/12 | story-2026-12-23-3, story-2026-12-29-3 | duels arabes : le titre mord sur le sous-titre | refaites au même chemin ; design.py story_duel : écart porté à 34 px pour un titre arabe
+21/12 | story-2026-12-27-hf-taafi-ar-2, story-2026-12-28-hf-thiqi-binafsik-ar, story-2026-12-30-hf-al-najah-box | titre arabe qui mord (ou touche presque) la liste des livres, non vues le 18/12 | refaites au même chemin
+21/12 | story-2027-01-01-1 | عدّاء الطائرة الورقية : livre coupé à gauche | refaite au même chemin (aesthetic-2, livre entier)
+21/12 | story-2027-01-01-4 | Anatomy : les deux livres coupés par le bord | refaite au même chemin avec la couverture du site
+21/12 | story-2027-01-02-4 | Yellowface : page de titre UK « Rebecca F. Kuang », pas de couverture | refaite au même chemin (aesthetic-5, R. F. Kuang)
+21/12 | post-2026-11-21-fix-her-up | page nette trouvée par B (fix-her-up-page-1), mais Fix Her Up est dans le pack Rire & rougir du 31/12 | gardé en attente jusqu'au 01/03/2027
+21/12 | post-2026-12-21-miracle-morning | même œuvre que The Miracle Morning (EN, 10/12), autre produit | gardé, déjà signalé
+21/12 | reel #2192606 (01/01) The Kite Runner | posté le 10/11 (52 j) et reel #1757581 le 25/12 ; autre édition que le site ; extraits du film (visages d'acteurs, sous-titres) ; 1re image sans couverture | signalé à Amine
+21/12 | reel #2192607 (02/01) شهد قربان | الياقوت déjà en reel les 24 et 30/12 ; texte incrusté ; 1re image = tranches de livres, sans couverture | signalé à Amine
+21/12 | reel #2194615 (03/01) ممتلئ بالفراغ | la vidéo montre une dizaine de livres, la légende un seul ; texte incrusté | signalé à Amine
+21/12 | reels hors période #2472254 (07/01), #2214019 (06/01), #2472255 (08/01), #2194617 (05/01) | السماح بالرحيل : texte « à lire avant 2027 » publié après le Nouvel An + reel du 04/12 ; رسائل من القرآن 5e reel ; Never Lie 3e reel sur ce livre + liste du 18/12 ; الحياة ليست رجلًا 2e fois | signalé à Amine

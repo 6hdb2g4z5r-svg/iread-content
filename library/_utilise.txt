@@ -466,7 +466,7 @@ photos/أبي الذي أكره/abi-alladhi-akrah-aesthetic-1.jpg | 2026-12-28 |
 photos/Fearless/fearless-aesthetic-4.jpg | 2026-12-28 | post-2026-12-28-fearless-lauren-roberts
 photos/Fearless/fearless-page-1-redresse.jpg | 2026-12-28 | post-2026-12-28-fearless-lauren-roberts
 photos/Atomic Habits/atomic-habits-page-5.jpg | 2026-12-28 | story-2026-12-28-2
-photos/The Art of Spending Money/the-art-of-spending-money-aesthetic-2.jpg | 2026-12-28 | post-2026-12-28-the-art-of-spending-money
+photos/The Art of Spending Money/the-art-of-spending-money-aesthetic-1.jpg | 2026-12-28 | post-2026-12-28-the-art-of-spending-money
 photos/The Art of Spending Money/the-art-of-spending-money-page-2.jpg | 2026-12-28 | post-2026-12-28-the-art-of-spending-money
 photos/The Art of Spending Money/the-art-of-spending-money-page-1.jpg | 2026-12-28 | post-2026-12-28-the-art-of-spending-money
 photos/Believe Me/believe-me-mafi-aesthetic-4.jpg | 2026-12-28 | story-2026-12-28-4
@@ -490,7 +490,7 @@ photos/How to Talk to Anyone/how-to-talk-to-anyone-page-4.jpg | 2026-12-31 | pos
 photos/الليالي البيضاء/al-layali-al-bayda-page-3.jpg | 2026-12-31 | story-2026-12-31-2
 photos/King of Wrath/king-of-wrath-aesthetic-1.jpg | 2026-12-31 | story-2026-12-31-4
 photos/PACK Rire & rougir/rire-et-rougir-kie-pack-hf-1.jpg | 2026-12-31 | post-2026-12-31-pack-rire-et-rougir
-photos/عدّاء الطائرة الورقية/adda-al-taira-al-waraqiya-aesthetic-1.jpg | 2027-01-01 | story-2027-01-01-1
+photos/عدّاء الطائرة الورقية/adda-al-taira-al-waraqiya-aesthetic-2.jpg | 2027-01-01 | story-2027-01-01-1
 photos/The Laws of Human Nature/the-laws-of-human-nature-robert-greene-aesthetic-1.jpg | 2027-01-01 | post-2027-01-01-the-laws-of-human-nature
 photos/The Laws of Human Nature/the-laws-of-human-nature-robert-greene-page-1.jpg | 2027-01-01 | post-2027-01-01-the-laws-of-human-nature
 photos/The 48 Laws of Power/48-laws-page-6.jpg | 2027-01-01 | story-2027-01-01-2
@@ -498,7 +498,7 @@ photos/Anatomy: A Love Story/anatomy-a-love-story-aesthetic-1.jpg | 2027-01-01 |
 photos/فاستجبنا له/fastajabna-lah-aesthetic-2.jpg | 2027-01-02 | story-2027-01-02-1
 photos/PACK Heal & Breathe/heal-and-breathe-kie-pack-hf-1.jpg | 2027-01-02 | post-2027-01-02-pack-heal-and-breathe
 photos/إلى المنكسرة قلوبهم/ila-al-munkasira-qulubuhum-page-2.jpg | 2027-01-02 | story-2027-01-02-2
-photos/Yellowface/yellowface-aesthetic-2.jpg | 2027-01-02 | story-2027-01-02-4
+photos/Yellowface/yellowface-aesthetic-5.jpg | 2027-01-02 | story-2027-01-02-4
 photos/The Stranger/the-stranger-page-3-redresse.jpg | 2026-12-18 | story-2026-12-18-2
 photos/Believe Me/believe-me-mafi-aesthetic-5.jpg | 2026-12-18 | post-2026-12-18-believe-me
 photos/The Deal/the-deal-aesthetic-5.jpg | 2026-12-20 | story-2026-12-20-4

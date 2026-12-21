@@ -20,6 +20,6 @@ post-2026-11-20-hunak-anhar-fi-al-sama | هناك أنهار في السماء |
 post-2026-11-20-too-nice-for-your-own-good | Too Nice for Your Own Good | 2026-11-20T21:25 | page à trouver
 post-2026-11-21-la-psychologie-de-l-argent | La psychologie de l'argent | 2026-11-21T12:00 | page à trouver
 post-2026-11-21-taammulat-malek-bennabi | تأملات | 2026-11-21T15:00 | page à trouver
-post-2026-11-21-fix-her-up | Fix Her Up | 2026-11-21T16:30 | page-2 écartée le 09/11 (photo 576 px illisible, juron) : page nette à trouver
+post-2026-11-21-fix-her-up | Fix Her Up | 2026-11-21T16:30 | page OK depuis le 19/12 (fix-her-up-page-1), mais livre dans le pack Rire & rougir du 31/12 : pas de post avant le 01/03/2027
 post-2026-11-21-ibqa-qawiyyan | ابق قويًا | 2026-11-21T21:25 | page à trouver
 post-2026-11-12-the-art-of-war | The Art of War | 2026-11-12T11:05 | retiré le 09/11 : page en traduction Giles, couverture Cleary ; vraie page Cleary à trouver (item complet : schedule.json au commit 03125ba)

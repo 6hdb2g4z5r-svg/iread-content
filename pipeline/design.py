@@ -435,7 +435,8 @@ def story_duel(cover_a, cover_b, question, sub, out, cta="Réponds en message", 
     d = ImageDraw.Draw(img)
     pill(img, SW // 2, 215, kicker, bg=NAVY, fg=WHITE)
     y = draw_block(d, SW // 2, 262, question, "serif", 70, 600, INK, 960, max_lines=2)
-    y = draw_block(d, SW // 2, y + 10, sub, "sans", 30, 400, MUTED, 960, max_lines=2)
+    # Titre arabe (Amiri) : les lettres descendantes (ي، م، ن…) mordaient sur le sous-titre (contrôle E du 21/12)
+    y = draw_block(d, SW // 2, y + (34 if is_ar(question) else 10), sub, "sans", 30, 400, MUTED, 960, max_lines=2)
     boxes = _pack_boxes(2, "cascade", int(y) + 40, 1600)
     for i, (c, (x, yy, w, h, r)) in enumerate(zip((cover_a, cover_b), boxes)):
         im = load(c); _place(img, im, (x, yy, w, h), r)
