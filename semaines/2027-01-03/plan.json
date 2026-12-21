@@ -1,0 +1,1357 @@
+[
+ {
+  "id": "story-2027-01-03-1",
+  "kind": "story",
+  "publish_at": "2027-01-03T10:00:00+00:00",
+  "title": "بيتشيني",
+  "slides": [
+   {
+    "fn": "story_photo",
+    "args": {
+     "photo_path": "photos/بيتشيني/bitshini-maryam-al-haisi-ar-aesthetic-2.jpg",
+     "title": "بيتشيني",
+     "kicker": "قراءة اليوم",
+     "cta": "متوفر على iread.ma",
+     "lang": "ar"
+    }
+   }
+  ]
+ },
+ {
+  "id": "post-2027-01-03-jane-eyre",
+  "kind": "carousel",
+  "publish_at": "2027-01-03T12:00:00+00:00",
+  "title": "Jane Eyre",
+  "caption": "🕯️ Jane Eyre – Charlotte Brontë\n\nAn orphan nobody wanted, a gloomy manor on the moors, a master with a secret… and a heroine who refuses to be anyone's lesser. One of the greatest love stories ever written, and one of the bravest voices in literature.\n\n\"There was no possibility of taking a walk that day.\" The perfect first line for a winter evening: swipe to read chapter 1 👉\n\n🚚 Free delivery from 3 books · Cash on delivery\n\n#iRead #ireadma #JaneEyre #CharlotteBronte #ClassicBooks #WinterReads #BooksMorocco #Bookstagram\n\n👉 Order now via DM, WhatsApp or on www.iread.ma ✅",
+  "slides": [
+   {
+    "fn": "post_photo",
+    "args": {
+     "photo_path": "photos/Jane Eyre/jane-eyre-aesthetic-3.jpg"
+    }
+   },
+   {
+    "fn": "post_page",
+    "args": {
+     "page_path": "photos/Jane Eyre/jane-eyre-page-2.jpg",
+     "box": [
+      0.07,
+      0.13,
+      1,
+      0.631
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "story-2027-01-03-2",
+  "kind": "story",
+  "publish_at": "2027-01-03T14:00:00+00:00",
+  "title": "مقتطف · الداء والدواء",
+  "slides": [
+   {
+    "fn": "story_extract_full",
+    "args": {
+     "cover_path": "couvertures/al-daa-wal-dawaa.jpg",
+     "page_path": "photos/الداء والدواء/al-daa-wal-dawaa-page-1.jpg",
+     "title": "الداء والدواء",
+     "author": "ابن قيم الجوزية",
+     "kicker": "مقتطف",
+     "cta": "اطلبه عبر الرسائل",
+     "lang": "ar",
+     "box": [
+      0,
+      0.06,
+      1,
+      0.88
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "story-2027-01-03-3",
+  "kind": "story",
+  "publish_at": "2027-01-03T15:45:00+00:00",
+  "title": "Soufi, mon amour ou La Bâtarde d'Istanbul ?",
+  "slides": [
+   {
+    "fn": "story_duel",
+    "args": {
+     "cover_a": "couvertures/soufi-mon-amour.jpg",
+     "cover_b": "couvertures/la-batarde-d-istanbul.jpg",
+     "question": "Soufi, mon amour ou La Bâtarde d'Istanbul ?",
+     "sub": "Deux romans d'Elif Shafak. Lequel ouvrez-vous ce soir ?",
+     "cta": "Réponds en message",
+     "kicker": "A ou B ?",
+     "lang": "fr"
+    }
+   }
+  ]
+ },
+ {
+  "id": "post-2027-01-03-li-yatmainna-qalbi",
+  "kind": "carousel",
+  "publish_at": "2027-01-03T16:30:00+00:00",
+  "title": "ليطمئن قلبي",
+  "caption": "🌅 ليطمئن قلبي – أدهم شرقاوي\n\nرواية عن الحب والفراق، وعن أسئلة الإيمان والشك التي نخجل أحيانًا من طرحها. حوارات صادقة بين أصدقاء، وقلب يبحث عن طمأنينته.\n\n« بودّي لو رأيتني الآن بعد فراقك، لن تعرفيني » اسحب لقراءة الصفحة 👈\n\n🚚 توصيل مجاني ابتداءً من 3 كتب · الدفع عند الاستلام\n\n#iRead #ireadma #ليطمئن_قلبي #أدهم_شرقاوي #روايات_عربية #كتب_عربية #كتب_المغرب #اقتباسات\n\n👉 اطلبه الآن عبر الرسائل الخاصة أو واتساب أو من موقعنا www.iread.ma ✅",
+  "slides": [
+   {
+    "fn": "post_photo",
+    "args": {
+     "photo_path": "photos/ليطمئن قلبي/li-yatmainna-qalbi-aesthetic-1.jpg"
+    }
+   },
+   {
+    "fn": "post_page",
+    "args": {
+     "page_path": "photos/ليطمئن قلبي/li-yatmainna-qalbi-page-1.jpg",
+     "box": [
+      0.03,
+      0.19,
+      1,
+      0.725
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "story-2027-01-03-4",
+  "kind": "story",
+  "publish_at": "2027-01-03T18:30:00+00:00",
+  "title": "Babel",
+  "slides": [
+   {
+    "fn": "story_photo",
+    "args": {
+     "photo_path": "photos/Babel/babel-aesthetic-3.jpg",
+     "title": "Babel",
+     "kicker": "Tonight's read",
+     "cta": "Available on iread.ma",
+     "lang": "en"
+    }
+   }
+  ]
+ },
+ {
+  "id": "story-2027-01-04-1",
+  "kind": "story",
+  "publish_at": "2027-01-04T10:00:00+00:00",
+  "title": "الخادمة",
+  "slides": [
+   {
+    "fn": "story_photo",
+    "args": {
+     "photo_path": "photos/الخادمة/al-khadima-aesthetic-1.jpg",
+     "title": "الخادمة",
+     "kicker": "قراءة اليوم",
+     "cta": "متوفر على iread.ma",
+     "lang": "ar"
+    }
+   }
+  ]
+ },
+ {
+  "id": "story-2027-01-04-pk1",
+  "kind": "story",
+  "publish_at": "2027-01-04T11:15:00+00:00",
+  "title": "Pack · Mieux vivre, mieux travailler",
+  "slides": [
+   {
+    "fn": "story_pack",
+    "args": {
+     "cover_paths": [
+      "couvertures/attached.jpg",
+      "couvertures/the-5am-club.jpg",
+      "couvertures/deep-work-fr.jpg"
+     ],
+     "title": "Mieux vivre, mieux travailler",
+     "sub": "Relations, matinées, concentration : 3 livres pour bien commencer janvier",
+     "lang": "fr",
+     "dark": true,
+     "kicker": "Pack",
+     "cta": "Commande en DM ou sur iread.ma"
+    }
+   }
+  ]
+ },
+ {
+  "id": "post-2027-01-04-la-peste",
+  "kind": "carousel",
+  "publish_at": "2027-01-04T12:00:00+00:00",
+  "title": "La Peste",
+  "caption": "🐈‍⬛ La Peste – Albert Camus\n\nOran, les années 1940. Des rats meurent dans les rues, puis la ville se referme sur ses habitants. Un médecin, un prêtre, un journaliste : que fait-on, et qui devient-on, quand tout bascule ?\n\nLe grand roman de la solidarité face à l'absurde. Faites glisser pour lire la page des carnets de Tarrou 👉\n\n📚 Aussi dans notre pack Albert Camus, à prix réduit\n\n🚚 Livraison gratuite dès 3 livres · Paiement à la livraison\n\n#iRead #ireadma #LaPeste #AlbertCamus #Classique #LitteratureFrancaise #LivreMaroc #Bookstagram\n\n👉 Commandez dès maintenant via DM, WhatsApp ou sur www.iread.ma ✅",
+  "slides": [
+   {
+    "fn": "post_photo",
+    "args": {
+     "photo_path": "photos/La Peste/lapeste-aesthetic-5.jpg"
+    }
+   },
+   {
+    "fn": "post_page",
+    "args": {
+     "page_path": "photos/La Peste/la-peste-page-2.jpg",
+     "box": [
+      0.2,
+      0.318,
+      0.812,
+      0.659
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "story-2027-01-04-pk2",
+  "kind": "story",
+  "publish_at": "2027-01-04T13:15:00+00:00",
+  "title": "Pack · مجموعة سارة علي",
+  "slides": [
+   {
+    "fn": "story_pack",
+    "args": {
+     "cover_paths": [
+      "couvertures/hayat-laysat-rajulan.jpg",
+      "couvertures/taht-musamma-al-rujula.jpg",
+      "couvertures/lan-yaksirani-rajul.jpg",
+      "couvertures/min-rahmi-wuliditu-rajulan.jpg"
+     ],
+     "title": "مجموعة سارة علي",
+     "sub": "أربعة كتب عن المرأة والقوة",
+     "lang": "ar",
+     "dark": false,
+     "kicker": "باقة",
+     "cta": "اطلب عبر الرسائل أو على iread.ma"
+    }
+   }
+  ]
+ },
+ {
+  "id": "story-2027-01-04-2",
+  "kind": "story",
+  "publish_at": "2027-01-04T14:00:00+00:00",
+  "title": "Extrait · Meditations",
+  "slides": [
+   {
+    "fn": "story_extract_full",
+    "args": {
+     "cover_path": "couvertures/meditations-marcus-aurelius.jpg",
+     "page_path": "photos/Meditations/meditations-page-2.jpg",
+     "title": "Meditations",
+     "author": "Marcus Aurelius",
+     "kicker": "Excerpt",
+     "cta": "Order via DM",
+     "lang": "en",
+     "box": [
+      0,
+      0.158,
+      0.955,
+      0.985
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "story-2027-01-04-3",
+  "kind": "story",
+  "publish_at": "2027-01-04T15:45:00+00:00",
+  "title": "Coup de cœur · Les Échelles du Levant",
+  "slides": [
+   {
+    "fn": "story_cover_full",
+    "args": {
+     "cover_path": "couvertures/les-echelles-du-levant.jpg",
+     "title": "Les Échelles du Levant",
+     "author": "Amin Maalouf",
+     "tagline": "Un homme, un grand amour, et l'Histoire qui les sépare.",
+     "kicker": "Coup de cœur",
+     "cta": "Commande en DM",
+     "lang": "fr"
+    }
+   }
+  ]
+ },
+ {
+  "id": "post-2027-01-04-shoe-dog",
+  "kind": "carousel",
+  "publish_at": "2027-01-04T16:30:00+00:00",
+  "title": "Shoe Dog",
+  "caption": "👟 Shoe Dog – Phil Knight\n\n1962. A young man borrows a little money from his father to import running shoes from Japan. Everyone thinks he's crazy. The memoir of the creator of Nike: debts, doubts, betrayals and stubborn belief.\n\n\"Let everyone else call your idea crazy… just keep going.\" The page to read before you start your project this year: swipe 👉\n\n📚 Also in our Power Moves pack (discounted pack price)\n\n🚚 Free delivery from 3 books · Cash on delivery\n\n#iRead #ireadma #ShoeDog #PhilKnight #Entrepreneurship #BusinessBooks #BooksMorocco #Bookstagram\n\n👉 Order now via DM, WhatsApp or on www.iread.ma ✅",
+  "slides": [
+   {
+    "fn": "post_photo",
+    "args": {
+     "photo_path": "photos/Shoe Dog/shoe-dog-aesthetic-5.jpg"
+    }
+   },
+   {
+    "fn": "post_page",
+    "args": {
+     "page_path": "photos/Shoe Dog/shoe-dog-page-1-redresse.jpg",
+     "box": [
+      0.045,
+      0.518,
+      0.96,
+      0.925
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "story-2027-01-04-4",
+  "kind": "story",
+  "publish_at": "2027-01-04T18:30:00+00:00",
+  "title": "The Let Them Theory",
+  "slides": [
+   {
+    "fn": "story_visual",
+    "args": {
+     "src_path": "visuels-verifies/let-them-theory-1.jpg",
+     "kicker": "Best-seller",
+     "cta": "Order via DM or on iread.ma"
+    }
+   }
+  ]
+ },
+ {
+  "id": "post-2027-01-04-spectacular",
+  "kind": "carousel",
+  "publish_at": "2027-01-04T21:25:00+00:00",
+  "title": "Spectacular",
+  "caption": "❄️ Spectacular – Stephanie Garber\n\nA Caraval holiday novella: snow over Valenda, a Great Holiday ball, and Tella searching for the perfect gift for Legend. Magic, glitter and stolen kisses, with beautiful illustrations by Rosie Fowinkle.\n\nFor everyone who isn't ready to let the holidays go ✨ Swipe to read the page 👉\n\n🚚 Free delivery from 3 books · Cash on delivery\n\n#iRead #ireadma #Spectacular #StephanieGarber #Caraval #Romantasy #BooksMorocco #Bookstagram\n\n👉 Order now via DM, WhatsApp or on www.iread.ma ✅",
+  "slides": [
+   {
+    "fn": "post_photo",
+    "args": {
+     "photo_path": "photos/Spectacular/spectacular-aesthetic-1.jpg"
+    }
+   },
+   {
+    "fn": "post_page",
+    "args": {
+     "page_path": "photos/Spectacular/spectacular-page-2.jpg",
+     "box": [
+      0.02,
+      0.15,
+      1,
+      0.9
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "story-2027-01-05-1",
+  "kind": "story",
+  "publish_at": "2027-01-05T10:00:00+00:00",
+  "title": "عقدك النفسية سجنك الأبدي",
+  "slides": [
+   {
+    "fn": "story_photo",
+    "args": {
+     "photo_path": "photos/عقدك النفسية سجنك الأبدي/uqadak-al-nafsiya-aesthetic-1.jpg",
+     "title": "عقدك النفسية سجنك الأبدي",
+     "kicker": "قراءة اليوم",
+     "cta": "متوفر على iread.ma",
+     "lang": "ar"
+    }
+   }
+  ]
+ },
+ {
+  "id": "story-2027-01-05-pk1",
+  "kind": "story",
+  "publish_at": "2027-01-05T11:15:00+00:00",
+  "title": "Pack · Self-Love",
+  "slides": [
+   {
+    "fn": "story_pack",
+    "args": {
+     "cover_paths": [
+      "couvertures/the-let-them-theory.jpg",
+      "couvertures/101-essays.jpg",
+      "couvertures/healing-is-the-new-high.jpg"
+     ],
+     "title": "Self-Love",
+     "sub": "Three books to be kinder to yourself this year",
+     "lang": "en",
+     "dark": false,
+     "kicker": "Pack",
+     "cta": "Order via DM or on iread.ma",
+     "layout": "cascade"
+    }
+   }
+  ]
+ },
+ {
+  "id": "post-2027-01-05-the-fault-in-our-stars",
+  "kind": "carousel",
+  "publish_at": "2027-01-05T12:00:00+00:00",
+  "title": "The Fault in Our Stars",
+  "caption": "💙 The Fault in Our Stars – John Green\n\nHazel and Augustus meet in a support group. They share a favourite book, a sharp sense of humour and very little time. Funny, tender, devastating: the love story that made a whole generation cry.\n\n\"I'm in love with you, and I'm not in the business of denying myself the simple pleasure of saying true things.\" Swipe to read the page 👉\n\n🚚 Free delivery from 3 books · Cash on delivery\n\n#iRead #ireadma #TheFaultInOurStars #JohnGreen #YABooks #LoveStory #BooksMorocco #Bookstagram\n\n👉 Order now via DM, WhatsApp or on www.iread.ma ✅",
+  "slides": [
+   {
+    "fn": "post_photo",
+    "args": {
+     "photo_path": "photos/The Fault in Our Stars/the-fault-in-our-stars-aesthetic-1.jpg"
+    }
+   },
+   {
+    "fn": "post_page",
+    "args": {
+     "page_path": "photos/The Fault in Our Stars/the-fault-in-our-stars-page-2.jpg",
+     "box": [
+      0,
+      0.291,
+      1,
+      0.8
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "story-2027-01-05-pk2",
+  "kind": "story",
+  "publish_at": "2027-01-05T13:15:00+00:00",
+  "title": "Pack · عقل وقلب",
+  "slides": [
+   {
+    "fn": "story_pack",
+    "args": {
+     "cover_paths": [
+      "couvertures/quwwat-aqlak-al-batin.jpg",
+      "couvertures/al-adat-al-sabaa-lil-nas.jpg",
+      "couvertures/rasail-min-al-quran.jpg"
+     ],
+     "title": "عقل وقلب",
+     "sub": "لعقل أقوى وقلب أهدأ",
+     "lang": "ar",
+     "dark": true,
+     "kicker": "باقة",
+     "cta": "اطلب عبر الرسائل أو على iread.ma",
+     "layout": "vedette"
+    }
+   }
+  ]
+ },
+ {
+  "id": "story-2027-01-05-2",
+  "kind": "story",
+  "publish_at": "2027-01-05T14:00:00+00:00",
+  "title": "Extrait · The Summer I Turned Pretty",
+  "slides": [
+   {
+    "fn": "story_extract_full",
+    "args": {
+     "cover_path": "couvertures/the-summer-i-turned-pretty.jpg",
+     "page_path": "photos/The Summer I Turned Pretty/the-summer-i-turned-pretty-page-2.jpg",
+     "title": "The Summer I Turned Pretty",
+     "author": "Jenny Han",
+     "kicker": "Excerpt",
+     "cta": "Order via DM",
+     "lang": "en",
+     "box": [
+      0,
+      0.375,
+      1,
+      0.625
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "story-2027-01-05-3",
+  "kind": "story",
+  "publish_at": "2027-01-05T15:45:00+00:00",
+  "title": "Heureux les fêlés ou Et ils vécurent heureux ?",
+  "slides": [
+   {
+    "fn": "story_duel",
+    "args": {
+     "cover_a": "couvertures/heureux-les-feles.jpg",
+     "cover_b": "couvertures/et-ils-vecurent-heureux.jpg",
+     "question": "Heureux les fêlés ou Et ils vécurent heureux ?",
+     "sub": "Deux romans lumineux de Raphaëlle Giordano. Votre choix ?",
+     "cta": "Réponds en message",
+     "kicker": "A ou B ?",
+     "lang": "fr"
+    }
+   }
+  ]
+ },
+ {
+  "id": "post-2027-01-05-pack-hassan-aourid-ar",
+  "kind": "post",
+  "publish_at": "2027-01-05T16:30:00+00:00",
+  "title": "Pack · حسن أوريد",
+  "caption": "🇲🇦 باقة · حسن أوريد\n\nرواء مكة · ربيع قرطبة · الشعبوية أو الخطر الداهم\n\nسيرة روائية عن رحلة إلى مكة غيّرت صاحبها، ورواية تعيدنا إلى قرطبة في أوج الأندلس، وكتاب فكري عن الشعبوية في عالم اليوم. ثلاثة وجوه لكاتب مغربي واحد.\n\n📚 الكتب 3 معًا بثمن مخفض في الباقة\n\n🚚 توصيل مجاني ابتداءً من 3 كتب · الدفع عند الاستلام\n\n#iRead #ireadma #حسن_أوريد #رواء_مكة #ربيع_قرطبة #أدب_مغربي #كتب_عربية #كتب_المغرب\n\n👉 اطلبها الآن عبر الرسائل الخاصة أو واتساب أو من موقعنا www.iread.ma ✅",
+  "slides": [
+   {
+    "fn": "post_photo",
+    "args": {
+     "photo_path": "photos/PACK حسن أوريد/hassan-aourid-ar-kie-pack-hf-1.jpg"
+    }
+   }
+  ]
+ },
+ {
+  "id": "story-2027-01-05-4",
+  "kind": "story",
+  "publish_at": "2027-01-05T18:30:00+00:00",
+  "title": "Regretting You",
+  "slides": [
+   {
+    "fn": "story_photo",
+    "args": {
+     "photo_path": "photos/Regretting You/regretting-you-aesthetic-2.jpg",
+     "title": "Regretting You",
+     "kicker": "Tonight's read",
+     "cta": "Available on iread.ma",
+     "lang": "en"
+    }
+   }
+  ]
+ },
+ {
+  "id": "post-2027-01-05-rich-dad-poor-dad",
+  "kind": "carousel",
+  "publish_at": "2027-01-05T21:25:00+00:00",
+  "title": "Rich Dad Poor Dad",
+  "caption": "💰 Rich Dad Poor Dad – Robert T. Kiyosaki\n\nTwo fathers, two ways of thinking about money. One works for it, the other makes it work for him. The personal finance classic that explains assets, liabilities and why school never taught you any of this.\n\n\"What I know makes me money. What I don't know loses me money.\" Swipe to read the page 👉\n\n📚 Also in our Money Mindset pack (discounted pack price)\n\n🚚 Free delivery from 3 books · Cash on delivery\n\n#iRead #ireadma #RichDadPoorDad #RobertKiyosaki #PersonalFinance #MoneyMindset #BooksMorocco #Bookstagram\n\n👉 Order now via DM, WhatsApp or on www.iread.ma ✅",
+  "slides": [
+   {
+    "fn": "post_photo",
+    "args": {
+     "photo_path": "photos/Rich Dad Poor Dad/rich-dad-aesthetic-4.jpg"
+    }
+   },
+   {
+    "fn": "post_page",
+    "args": {
+     "page_path": "photos/Rich Dad Poor Dad/rich-dad-page-1.jpg",
+     "box": [
+      0.05,
+      0.35,
+      0.93,
+      0.63
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "story-2027-01-06-1",
+  "kind": "story",
+  "publish_at": "2027-01-06T10:00:00+00:00",
+  "title": "أرني أنظر إليك",
+  "slides": [
+   {
+    "fn": "story_photo",
+    "args": {
+     "photo_path": "photos/أرني أنظر إليك/arini-anzur-ilayk-aesthetic-2.jpg",
+     "title": "أرني أنظر إليك",
+     "kicker": "قراءة اليوم",
+     "cta": "متوفر على iread.ma",
+     "lang": "ar"
+    }
+   }
+  ]
+ },
+ {
+  "id": "story-2027-01-06-pk1",
+  "kind": "story",
+  "publish_at": "2027-01-06T11:15:00+00:00",
+  "title": "Pack · Reprendre sa vie en main",
+  "slides": [
+   {
+    "fn": "story_pack",
+    "args": {
+     "cover_paths": [
+      "couvertures/la-theorie-let-them.jpg",
+      "couvertures/un-rien-peut-tout-changer.jpg",
+      "couvertures/miracle-morning.jpg"
+     ],
+     "title": "Reprendre sa vie en main",
+     "sub": "Les 3 best-sellers pour changer d'habitudes en 2027",
+     "lang": "fr",
+     "dark": true,
+     "kicker": "Pack",
+     "cta": "Commande en DM ou sur iread.ma",
+     "layout": "cascade"
+    }
+   }
+  ]
+ },
+ {
+  "id": "post-2027-01-06-east-of-eden",
+  "kind": "carousel",
+  "publish_at": "2027-01-06T12:00:00+00:00",
+  "title": "East of Eden",
+  "caption": "🌳 East of Eden – John Steinbeck\n\nTwo families in California's Salinas Valley, two generations of brothers, and one very old question: are we free to choose who we become? The novel Steinbeck considered his masterpiece.\n\n\"Sometimes a kind of glory lights up the mind of a man.\" Swipe to read one of its most beautiful pages 👉\n\n🚚 Free delivery from 3 books · Cash on delivery\n\n#iRead #ireadma #EastOfEden #JohnSteinbeck #ClassicBooks #AmericanLiterature #BooksMorocco #Bookstagram\n\n👉 Order now via DM, WhatsApp or on www.iread.ma ✅",
+  "slides": [
+   {
+    "fn": "post_photo",
+    "args": {
+     "photo_path": "photos/East of Eden/east-of-eden-aesthetic-1.jpg"
+    }
+   },
+   {
+    "fn": "post_page",
+    "args": {
+     "page_path": "photos/East of Eden/east-of-eden-page-2.jpg",
+     "box": [
+      0,
+      0.255,
+      1,
+      0.908
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "story-2027-01-06-pk2",
+  "kind": "story",
+  "publish_at": "2027-01-06T13:15:00+00:00",
+  "title": "Pack · إثارة نفسية",
+  "slides": [
+   {
+    "fn": "story_pack",
+    "args": {
+     "cover_paths": [
+      "couvertures/al-khadima.jpg",
+      "couvertures/al-marida-al-samita.jpg",
+      "couvertures/mutalazimat-frigoli.jpg"
+     ],
+     "title": "إثارة نفسية",
+     "sub": "3 روايات لن تنام قبل نهايتها",
+     "lang": "ar",
+     "dark": true,
+     "kicker": "باقة",
+     "cta": "اطلب عبر الرسائل أو على iread.ma",
+     "layout": "vedette"
+    }
+   }
+  ]
+ },
+ {
+  "id": "story-2027-01-06-2",
+  "kind": "story",
+  "publish_at": "2027-01-06T14:00:00+00:00",
+  "title": "مقتطف · عدّاء الطائرة الورقية",
+  "slides": [
+   {
+    "fn": "story_extract_full",
+    "args": {
+     "cover_path": "couvertures/adda-al-taira-al-waraqiya.jpg",
+     "page_path": "photos/عدّاء الطائرة الورقية/adda-al-taira-al-waraqiya-page-1.jpg",
+     "title": "عدّاء الطائرة الورقية",
+     "author": "خالد حسيني",
+     "kicker": "مقتطف",
+     "cta": "اطلبه عبر الرسائل",
+     "lang": "ar",
+     "box": [
+      0.1,
+      0.182,
+      1,
+      0.535
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "story-2027-01-06-3",
+  "kind": "story",
+  "publish_at": "2027-01-06T15:45:00+00:00",
+  "title": "Coup de cœur · Le Pouvoir des habitudes",
+  "slides": [
+   {
+    "fn": "story_cover_full",
+    "args": {
+     "cover_path": "couvertures/le-pouvoir-des-habitudes.jpg",
+     "title": "Le Pouvoir des habitudes",
+     "author": "Charles Duhigg",
+     "tagline": "Changer un rien pour tout changer : le bon livre pour vos résolutions.",
+     "kicker": "Coup de cœur",
+     "cta": "Commande en DM",
+     "lang": "fr"
+    }
+   }
+  ]
+ },
+ {
+  "id": "post-2027-01-06-pack-elif-shafak-en",
+  "kind": "post",
+  "publish_at": "2027-01-06T16:30:00+00:00",
+  "title": "Pack · Elif Shafak",
+  "caption": "🌹 PACK · Elif Shafak\n\n10 Minutes 38 Seconds in This Strange World · The Forty Rules of Love\n\nIstanbul through the last memories of Leila and the five friends who refuse to forget her. Then Ella, a housewife whose life changes when she reads about Rumi and Shams of Tabriz. Two unforgettable novels about love, friendship and freedom.\n\n📚 Both books together at a discounted pack price\n\n🚚 Free delivery from 3 books · Cash on delivery\n\n#iRead #ireadma #ElifShafak #TheFortyRulesOfLove #10Minutes38Seconds #Istanbul #BooksMorocco #Bookstagram\n\n👉 Order now via DM, WhatsApp or on www.iread.ma ✅",
+  "slides": [
+   {
+    "fn": "post_photo",
+    "args": {
+     "photo_path": "photos/PACK Elif Shafak/elif-shafak-en-kie-pack-hf-1.jpg"
+    }
+   }
+  ]
+ },
+ {
+  "id": "story-2027-01-06-4",
+  "kind": "story",
+  "publish_at": "2027-01-06T18:30:00+00:00",
+  "title": "The Housemaid Is Watching",
+  "slides": [
+   {
+    "fn": "story_photo",
+    "args": {
+     "photo_path": "photos/The Housemaid Is Watching/the-housemaid-is-watching-aesthetic-1.jpg",
+     "title": "The Housemaid Is Watching",
+     "kicker": "Tonight's read",
+     "cta": "Available on iread.ma",
+     "lang": "en"
+    }
+   }
+  ]
+ },
+ {
+  "id": "post-2027-01-06-november-9",
+  "kind": "carousel",
+  "publish_at": "2027-01-06T21:25:00+00:00",
+  "title": "November 9",
+  "caption": "📅 November 9 – Colleen Hoover\n\nFallon meets Ben, an aspiring novelist, the day before she moves across the country. They agree to meet every year on the same date, and no contact in between. Until Fallon starts to doubt whether Ben has been telling her the truth.\n\nOne day a year, one story you'll read in a night 💙 Swipe to read the page 👉\n\n📚 Also in our Colleen Hoover pack (discounted pack price)\n\n🚚 Free delivery from 3 books · Cash on delivery\n\n#iRead #ireadma #November9 #ColleenHoover #BookTok #RomanceBooks #BooksMorocco #Bookstagram\n\n👉 Order now via DM, WhatsApp or on www.iread.ma ✅",
+  "slides": [
+   {
+    "fn": "post_photo",
+    "args": {
+     "photo_path": "photos/November 9/november-9-aesthetic-9.jpg"
+    }
+   },
+   {
+    "fn": "post_page",
+    "args": {
+     "page_path": "photos/November 9/november-9-page-3.jpg",
+     "box": [
+      0.04,
+      0.35,
+      1,
+      0.627
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "story-2027-01-07-1",
+  "kind": "story",
+  "publish_at": "2027-01-07T10:00:00+00:00",
+  "title": "فتاة الياقة الزرقاء",
+  "slides": [
+   {
+    "fn": "story_photo",
+    "args": {
+     "photo_path": "photos/فتاة الياقة الزرقاء/fatat-al-yaqa-al-zarqa-aesthetic-1.jpg",
+     "title": "فتاة الياقة الزرقاء",
+     "kicker": "قراءة اليوم",
+     "cta": "متوفر على iread.ma",
+     "lang": "ar"
+    }
+   }
+  ]
+ },
+ {
+  "id": "story-2027-01-07-pk1",
+  "kind": "story",
+  "publish_at": "2027-01-07T11:15:00+00:00",
+  "title": "Pack · Hormozi $100M",
+  "slides": [
+   {
+    "fn": "story_pack",
+    "args": {
+     "cover_paths": [
+      "couvertures/100m-leads.jpg",
+      "couvertures/100m-offers.jpg",
+      "couvertures/100m-money-models.jpg"
+     ],
+     "title": "Hormozi $100M",
+     "sub": "Offers, leads, money models: the complete trilogy",
+     "lang": "en",
+     "dark": false,
+     "kicker": "Pack",
+     "cta": "Order via DM or on iread.ma"
+    }
+   }
+  ]
+ },
+ {
+  "id": "post-2027-01-07-fi-qalbi-untha-ibriyya-ar",
+  "kind": "carousel",
+  "publish_at": "2027-01-07T12:00:00+00:00",
+  "title": "في قلبي أنثى عبرية",
+  "caption": "🤎 في قلبي أنثى عبرية – د. خولة حمدي\n\nبين جنوب لبنان وتونس، تتقاطع حياة ندى، الفتاة اليهودية، وريما، اليتيمة المسلمة التي تربّت في بيت يهودي. رواية مستوحاة من قصة حقيقية عن الإيمان والحب والاختيار.\n\n« هل تقبلين بالزواج من رجل مسلم؟ » اسحب لقراءة الصفحة 👈\n\n🚚 توصيل مجاني ابتداءً من 3 كتب · الدفع عند الاستلام\n\n#iRead #ireadma #في_قلبي_أنثى_عبرية #خولة_حمدي #روايات_عربية #كتب_عربية #كتب_المغرب #رواية\n\n👉 اطلبه الآن عبر الرسائل الخاصة أو واتساب أو من موقعنا www.iread.ma ✅",
+  "slides": [
+   {
+    "fn": "post_photo",
+    "args": {
+     "photo_path": "photos/في قلبي أنثى عبرية/fi-qalbi-untha-ibriyya-ar-aesthetic-2.jpg"
+    }
+   },
+   {
+    "fn": "post_page",
+    "args": {
+     "page_path": "photos/في قلبي أنثى عبرية/fi-qalbi-untha-ibriyya-ar-page-1.jpg",
+     "box": [
+      0.09,
+      0.361,
+      0.916,
+      0.826
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "story-2027-01-07-pk2",
+  "kind": "story",
+  "publish_at": "2027-01-07T13:15:00+00:00",
+  "title": "Pack · عمرو عبد الحميد",
+  "slides": [
+   {
+    "fn": "story_pack",
+    "args": {
+     "cover_paths": [
+      "couvertures/ard-zikola.jpg",
+      "couvertures/amarita.jpg",
+      "couvertures/wadi-al-dhiab.jpg"
+     ],
+     "title": "عمرو عبد الحميد",
+     "sub": "سلسلة أرض زيكولا كاملة",
+     "lang": "ar",
+     "dark": true,
+     "kicker": "باقة",
+     "cta": "اطلب عبر الرسائل أو على iread.ma"
+    }
+   }
+  ]
+ },
+ {
+  "id": "story-2027-01-07-2",
+  "kind": "story",
+  "publish_at": "2027-01-07T14:00:00+00:00",
+  "title": "Extrait · Without Merit",
+  "slides": [
+   {
+    "fn": "story_extract_full",
+    "args": {
+     "cover_path": "couvertures/without-merit.jpg",
+     "page_path": "photos/Without Merit/without-merit-page-2-redresse.jpg",
+     "title": "Without Merit",
+     "author": "Colleen Hoover",
+     "kicker": "Excerpt",
+     "cta": "Order via DM",
+     "lang": "en",
+     "box": [
+      0.035,
+      0.255,
+      0.842,
+      0.783
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "story-2027-01-07-3",
+  "kind": "story",
+  "publish_at": "2027-01-07T15:45:00+00:00",
+  "title": "العادات السبع أم قوة عقلك الباطن؟",
+  "slides": [
+   {
+    "fn": "story_duel",
+    "args": {
+     "cover_a": "couvertures/al-adat-al-sabaa-lil-nas.jpg",
+     "cover_b": "couvertures/quwwat-aqlak-al-batin.jpg",
+     "question": "العادات السبع أم قوة عقلك الباطن؟",
+     "sub": "كتابان لبداية سنة جديدة، بأيهما تبدأ؟",
+     "cta": "أجب في رسالة",
+     "kicker": "أيّهما تختار؟",
+     "lang": "ar"
+    }
+   }
+  ]
+ },
+ {
+  "id": "post-2027-01-07-norwegian-wood",
+  "kind": "carousel",
+  "publish_at": "2027-01-07T16:30:00+00:00",
+  "title": "Norwegian Wood",
+  "caption": "🎵 Norwegian Wood – Haruki Murakami\n\nA Beatles song on a plane, and Toru is twenty again: Tokyo in the late 1960s, fragile Naoko, lively Midori, and the losses that shape a life. Murakami's most intimate novel, melancholic and impossible to forget.\n\n\"Life is a box of cookies.\" Swipe to read Midori's theory 👉\n\n🚚 Free delivery from 3 books · Cash on delivery\n\n#iRead #ireadma #NorwegianWood #HarukiMurakami #JapaneseLiterature #ModernClassics #BooksMorocco #Bookstagram\n\n👉 Order now via DM, WhatsApp or on www.iread.ma ✅",
+  "slides": [
+   {
+    "fn": "post_photo",
+    "args": {
+     "photo_path": "photos/Norwegian Wood/norwegian-wood-aesthetic-3.jpg"
+    }
+   },
+   {
+    "fn": "post_page",
+    "args": {
+     "page_path": "photos/Norwegian Wood/norwegian-wood-page-1.jpg",
+     "box": [
+      0.07,
+      0.623,
+      0.955,
+      0.821
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "story-2027-01-07-4",
+  "kind": "story",
+  "publish_at": "2027-01-07T18:30:00+00:00",
+  "title": "Books that made me fall in love with life again",
+  "slides": [
+   {
+    "fn": "story_visual",
+    "args": {
+     "src_path": "visuels-verifies/LA-1.jpg",
+     "kicker": "Our selection",
+     "cta": "Order via DM or on iread.ma"
+    }
+   }
+  ]
+ },
+ {
+  "id": "post-2027-01-07-pack-racines-marocaines",
+  "kind": "post",
+  "publish_at": "2027-01-07T21:25:00+00:00",
+  "title": "Pack · Racines marocaines",
+  "caption": "🇲🇦 PACK · Racines marocaines\n\nLe Passé simple · La Nuit sacrée · Le Dernier Ami · La Prisonnière\n\nDriss Chraïbi et sa révolte, Tahar Ben Jelloun deux fois, dont son prix Goncourt, et le récit bouleversant de Malika Oufkir. Quatre voix pour lire le Maroc autrement.\n\nUn beau programme pour les soirées de janvier, avec un verre de thé à la menthe 🌿\n\n📚 Les 4 livres réunis, à prix réduit\n\n🚚 Livraison gratuite dès 3 livres · Paiement à la livraison\n\n#iRead #ireadma #LitteratureMarocaine #TaharBenJelloun #DrissChraibi #LaPrisonniere #LivreMaroc #Bookstagram\n\n👉 Commandez dès maintenant via DM, WhatsApp ou sur www.iread.ma ✅",
+  "slides": [
+   {
+    "fn": "post_photo",
+    "args": {
+     "photo_path": "photos/PACK Racines marocaines/racines-marocaines-kie-pack-1.jpg"
+    }
+   }
+  ]
+ },
+ {
+  "id": "story-2027-01-08-1",
+  "kind": "story",
+  "publish_at": "2027-01-08T10:00:00+00:00",
+  "title": "أكتب حتى لا أصاب بالجنون",
+  "slides": [
+   {
+    "fn": "story_photo",
+    "args": {
+     "photo_path": "photos/أكتب حتى لا أصاب بالجنون - الجزء الثاني/aktub-hatta-la-2-aesthetic-2.jpg",
+     "title": "أكتب حتى لا أصاب بالجنون",
+     "kicker": "قراءة اليوم",
+     "cta": "متوفر على iread.ma",
+     "lang": "ar"
+    }
+   }
+  ]
+ },
+ {
+  "id": "story-2027-01-08-pk1",
+  "kind": "story",
+  "publish_at": "2027-01-08T11:15:00+00:00",
+  "title": "Pack · Mode Discipline ON",
+  "slides": [
+   {
+    "fn": "story_pack",
+    "args": {
+     "cover_paths": [
+      "couvertures/atomic-habits.jpg",
+      "couvertures/the-compound-effect.jpg",
+      "couvertures/can-t-hurt-me.jpg"
+     ],
+     "title": "Mode Discipline ON",
+     "sub": "Habits, consistency and a mind of steel",
+     "lang": "en",
+     "dark": true,
+     "kicker": "Pack",
+     "cta": "Order via DM or on iread.ma",
+     "layout": "cascade"
+    }
+   }
+  ]
+ },
+ {
+  "id": "post-2027-01-08-the-count-of-monte-cristo",
+  "kind": "carousel",
+  "publish_at": "2027-01-08T12:00:00+00:00",
+  "title": "The Count of Monte Cristo",
+  "caption": "⚓ The Count of Monte Cristo – Alexandre Dumas\n\nEdmond Dantès is nineteen, in love and about to become captain. Then, at his own betrothal feast, he is arrested for a crime he didn't commit and locked up in the Château d'If. There he meets an old abbé, learns of a treasure… and plans the most patient revenge in literature.\n\n\"Because I have insinuated a feeling into your heart that was not previously there: the desire for revenge.\" Swipe to read the page 👉\n\n🚚 Free delivery from 3 books · Cash on delivery\n\n#iRead #ireadma #TheCountOfMonteCristo #AlexandreDumas #ClassicBooks #RevengeStory #BooksMorocco #Bookstagram\n\n👉 Order now via DM, WhatsApp or on www.iread.ma ✅",
+  "slides": [
+   {
+    "fn": "post_photo",
+    "args": {
+     "photo_path": "photos/The Count of Monte Cristo/the-count-of-monte-cristo-aesthetic-1.jpg"
+    }
+   },
+   {
+    "fn": "post_page",
+    "args": {
+     "page_path": "photos/The Count of Monte Cristo/the-count-of-monte-cristo-page-1-redresse.jpg",
+     "box": [
+      0.025,
+      0.285,
+      0.96,
+      0.535
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "story-2027-01-08-pk2",
+  "kind": "story",
+  "publish_at": "2027-01-08T13:15:00+00:00",
+  "title": "Pack · كلاسيكيات عالمية",
+  "slides": [
+   {
+    "fn": "story_pack",
+    "args": {
+     "cover_paths": [
+      "couvertures/mazraat-al-hayawan.jpg",
+      "couvertures/al-amir-machiavelli.jpg",
+      "couvertures/al-layali-al-bayda.jpg"
+     ],
+     "title": "كلاسيكيات عالمية",
+     "sub": "أورويل، مكيافيلي ودوستويفسكي",
+     "lang": "ar",
+     "dark": false,
+     "kicker": "باقة",
+     "cta": "اطلب عبر الرسائل أو على iread.ma",
+     "layout": "vedette"
+    }
+   }
+  ]
+ },
+ {
+  "id": "story-2027-01-08-2",
+  "kind": "story",
+  "publish_at": "2027-01-08T14:00:00+00:00",
+  "title": "مقتطف · ليطمئن قلبي",
+  "slides": [
+   {
+    "fn": "story_extract_full",
+    "args": {
+     "cover_path": "couvertures/li-yatmainna-qalbi.jpg",
+     "page_path": "photos/ليطمئن قلبي/li-yatmainna-qalbi-page-2.jpg",
+     "title": "ليطمئن قلبي",
+     "author": "أدهم شرقاوي",
+     "kicker": "مقتطف",
+     "cta": "اطلبه عبر الرسائل",
+     "lang": "ar",
+     "box": [
+      0.1,
+      0.09,
+      0.96,
+      0.588
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "story-2027-01-08-3",
+  "kind": "story",
+  "publish_at": "2027-01-08T15:45:00+00:00",
+  "title": "Coup de cœur · La Mort heureuse",
+  "slides": [
+   {
+    "fn": "story_cover_full",
+    "args": {
+     "cover_path": "couvertures/la-mort-heureuse.jpg",
+     "title": "La Mort heureuse",
+     "author": "Albert Camus",
+     "tagline": "Le tout premier roman de Camus, avant L'Étranger.",
+     "kicker": "Coup de cœur",
+     "cta": "Commande en DM",
+     "lang": "fr"
+    }
+   }
+  ]
+ },
+ {
+  "id": "post-2027-01-08-well-always-have-summer",
+  "kind": "carousel",
+  "publish_at": "2027-01-08T16:30:00+00:00",
+  "title": "We'll Always Have Summer",
+  "caption": "🐚 We'll Always Have Summer – Jenny Han\n\nTwo brothers, one girl, and the summer she finally has to choose. The last book of The Summer I Turned Pretty trilogy: are you Team Conrad or Team Jeremiah?\n\nA little sunshine in the middle of January ☀️ Swipe to read the page 👉\n\n🚚 Free delivery from 3 books · Cash on delivery\n\n#iRead #ireadma #WellAlwaysHaveSummer #JennyHan #TheSummerITurnedPretty #TeamConrad #BooksMorocco #Bookstagram\n\n👉 Order now via DM, WhatsApp or on www.iread.ma ✅",
+  "slides": [
+   {
+    "fn": "post_photo",
+    "args": {
+     "photo_path": "photos/We'll Always Have Summer/well-always-have-summer-aesthetic-1.jpg"
+    }
+   },
+   {
+    "fn": "post_page",
+    "args": {
+     "page_path": "photos/We'll Always Have Summer/well-always-have-summer-page-1.jpg",
+     "box": [
+      0.03,
+      0.075,
+      0.93,
+      0.684
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "story-2027-01-08-4",
+  "kind": "story",
+  "publish_at": "2027-01-08T18:30:00+00:00",
+  "title": "Twisted Lies",
+  "slides": [
+   {
+    "fn": "story_photo",
+    "args": {
+     "photo_path": "photos/Twisted Lies/twisted-lies-aesthetic-1.jpg",
+     "title": "Twisted Lies",
+     "kicker": "Tonight's read",
+     "cta": "Available on iread.ma",
+     "lang": "en"
+    }
+   }
+  ]
+ },
+ {
+  "id": "post-2027-01-08-one-dark-window",
+  "kind": "carousel",
+  "publish_at": "2027-01-08T21:25:00+00:00",
+  "title": "One Dark Window",
+  "caption": "🌫️ One Dark Window – Rachel Gillig\n\nElspeth Spindle needs more than luck to survive in Blunder: she needs the Nightmare, an ancient spirit trapped in her head. Magical cards, a cursed mist, a highwayman with secrets… gothic fantasy at its most addictive.\n\n\"As if nothing else mattered but to hold one another.\" Swipe to read the page 👉\n\n🚚 Free delivery from 3 books · Cash on delivery\n\n#iRead #ireadma #OneDarkWindow #RachelGillig #GothicFantasy #Romantasy #BooksMorocco #Bookstagram\n\n👉 Order now via DM, WhatsApp or on www.iread.ma ✅",
+  "slides": [
+   {
+    "fn": "post_photo",
+    "args": {
+     "photo_path": "photos/One Dark Window/one-dark-window-aesthetic-1.jpg"
+    }
+   },
+   {
+    "fn": "post_page",
+    "args": {
+     "page_path": "photos/One Dark Window/one-dark-window-page-3.jpg",
+     "box": [
+      0,
+      0.375,
+      1,
+      0.69
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "story-2027-01-09-1",
+  "kind": "story",
+  "publish_at": "2027-01-09T10:00:00+00:00",
+  "title": "السلام عليك يا صاحبي",
+  "slides": [
+   {
+    "fn": "story_photo",
+    "args": {
+     "photo_path": "photos/السلام عليك يا صاحبي/al-salam-alayka-ya-sahibi-aesthetic-2.jpg",
+     "title": "السلام عليك يا صاحبي",
+     "kicker": "قراءة اليوم",
+     "cta": "متوفر على iread.ma",
+     "lang": "ar"
+    }
+   }
+  ]
+ },
+ {
+  "id": "story-2027-01-09-pk1",
+  "kind": "story",
+  "publish_at": "2027-01-09T11:15:00+00:00",
+  "title": "Pack · أحمد آل حمدان",
+  "slides": [
+   {
+    "fn": "story_pack",
+    "args": {
+     "cover_paths": [
+      "couvertures/ababil.jpg",
+      "couvertures/al-sijjil.jpg",
+      "couvertures/arsas-1.jpg"
+     ],
+     "title": "أحمد آل حمدان",
+     "sub": "ثلاث روايات لا تُترك من اليد",
+     "lang": "ar",
+     "dark": false,
+     "kicker": "باقة",
+     "cta": "اطلب عبر الرسائل أو على iread.ma",
+     "layout": "vedette"
+    }
+   }
+  ]
+ },
+ {
+  "id": "post-2027-01-09-wuthering-heights",
+  "kind": "carousel",
+  "publish_at": "2027-01-09T12:00:00+00:00",
+  "title": "Wuthering Heights",
+  "caption": "🌬️ Wuthering Heights – Emily Brontë\n\nCatherine and Heathcliff, two wild souls on the Yorkshire moors, and a love so strong it destroys everything around it. The only novel Emily Brontë ever wrote, and it was enough.\n\n\"Nelly, I am Heathcliff!\" Swipe to read the most famous declaration in English literature 👉\n\n🚚 Free delivery from 3 books · Cash on delivery\n\n#iRead #ireadma #WutheringHeights #EmilyBronte #ClassicBooks #GothicRomance #BooksMorocco #Bookstagram\n\n👉 Order now via DM, WhatsApp or on www.iread.ma ✅",
+  "slides": [
+   {
+    "fn": "post_photo",
+    "args": {
+     "photo_path": "photos/Wuthering Heights/wuthering-heights-aesthetic-1.jpg"
+    }
+   },
+   {
+    "fn": "post_page",
+    "args": {
+     "page_path": "photos/Wuthering Heights/wuthering-heights-page-2.jpg",
+     "box": [
+      0.07,
+      0.092,
+      0.965,
+      0.578
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "story-2027-01-09-pk2",
+  "kind": "story",
+  "publish_at": "2027-01-09T13:15:00+00:00",
+  "title": "Pack · المال",
+  "slides": [
+   {
+    "fn": "story_pack",
+    "args": {
+     "cover_paths": [
+      "couvertures/al-ab-al-ghani.jpg",
+      "couvertures/saykolojiyat-al-mal.jpg",
+      "couvertures/aghna-rajul-fi-babil.jpg"
+     ],
+     "title": "المال",
+     "sub": "أهم 3 كتب لفهم المال",
+     "lang": "ar",
+     "dark": true,
+     "kicker": "باقة",
+     "cta": "اطلب عبر الرسائل أو على iread.ma",
+     "layout": "cascade"
+    }
+   }
+  ]
+ },
+ {
+  "id": "story-2027-01-09-2",
+  "kind": "story",
+  "publish_at": "2027-01-09T14:00:00+00:00",
+  "title": "Extrait · Can't Hurt Me",
+  "slides": [
+   {
+    "fn": "story_extract_full",
+    "args": {
+     "cover_path": "couvertures/can-t-hurt-me.jpg",
+     "page_path": "photos/Can't Hurt Me/cant-hurt-me-page-1.jpg",
+     "title": "Can't Hurt Me",
+     "author": "David Goggins",
+     "kicker": "Excerpt",
+     "cta": "Order via DM",
+     "lang": "en",
+     "box": [
+      0,
+      0.388,
+      1,
+      0.728
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "story-2027-01-09-3",
+  "kind": "story",
+  "publish_at": "2027-01-09T15:45:00+00:00",
+  "title": "Un rien peut tout changer ! ou Miracle Morning ?",
+  "slides": [
+   {
+    "fn": "story_duel",
+    "args": {
+     "cover_a": "couvertures/un-rien-peut-tout-changer.jpg",
+     "cover_b": "couvertures/miracle-morning.jpg",
+     "question": "Un rien peut tout changer ! ou Miracle Morning ?",
+     "sub": "Deux méthodes pour tenir ses résolutions. La vôtre ?",
+     "cta": "Réponds en message",
+     "kicker": "A ou B ?",
+     "lang": "fr"
+    }
+   }
+  ]
+ },
+ {
+  "id": "post-2027-01-09-pack-zikola-ar",
+  "kind": "post",
+  "publish_at": "2027-01-09T16:30:00+00:00",
+  "title": "Pack · أرض زيكولا 2 و 3",
+  "caption": "🐺 باقة · أرض زيكولا 2 و 3\n\nأماريتا · وادي الذئاب المنسية\n\nعد إلى الأرض التي يتعامل أهلها بوحدات الذكاء بدل المال. جزآن من أشهر سلسلة لعمرو عبد الحميد، مغامرة وتشويق حتى آخر صفحة.\n\n📚 الجزآن معًا بثمن مخفض في الباقة\n\n🚚 توصيل مجاني ابتداءً من 3 كتب · الدفع عند الاستلام\n\n#iRead #ireadma #أرض_زيكولا #أماريتا #وادي_الذئاب_المنسية #عمرو_عبد_الحميد #روايات_عربية #كتب_المغرب\n\n👉 اطلبها الآن عبر الرسائل الخاصة أو واتساب أو من موقعنا www.iread.ma ✅",
+  "slides": [
+   {
+    "fn": "post_photo",
+    "args": {
+     "photo_path": "photos/PACK أرض زيكولا 2 و 3/zikola-ar-kie-pack-2.jpg"
+    }
+   }
+  ]
+ },
+ {
+  "id": "story-2027-01-09-4",
+  "kind": "story",
+  "publish_at": "2027-01-09T18:30:00+00:00",
+  "title": "سلسلة رسائل · أدهم شرقاوي",
+  "slides": [
+   {
+    "fn": "story_visual",
+    "args": {
+     "src_path": "visuels-verifies/LD-1.jpg",
+     "kicker": "اختيارنا",
+     "cta": "اطلبها عبر الرسائل أو على iread.ma"
+    }
+   }
+  ]
+ },
+ {
+  "id": "story-2027-01-09-pk3",
+  "kind": "story",
+  "publish_at": "2027-01-09T21:25:00+00:00",
+  "title": "Pack · La Femme de ménage",
+  "slides": [
+   {
+    "fn": "story_pack",
+    "args": {
+     "cover_paths": [
+      "couvertures/la-femme-de-menage.jpg",
+      "couvertures/les-secrets-de-la-femme-de-menage.jpg",
+      "couvertures/la-femme-de-menage-voit-tout.jpg"
+     ],
+     "title": "La Femme de ménage",
+     "sub": "La trilogie de Freida McFadden : 3 tomes, 3 nuits blanches",
+     "lang": "fr",
+     "dark": false,
+     "kicker": "Pack",
+     "cta": "Commande en DM ou sur iread.ma",
+     "layout": "vedette"
+    }
+   }
+  ]
+ }
+]
