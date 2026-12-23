@@ -27,7 +27,7 @@
    {
     "fn": "post_photo",
     "args": {
-     "photo_path": "photos/Jane Eyre/jane-eyre-aesthetic-3.jpg"
+     "photo_path": "photos/Jane Eyre/jane-eyre-aesthetic-3-recadre.jpg"
     }
    },
    {
@@ -328,7 +328,7 @@
    {
     "fn": "post_photo",
     "args": {
-     "photo_path": "photos/Spectacular/spectacular-aesthetic-1.jpg"
+     "photo_path": "photos/Spectacular/spectacular-aesthetic-2.jpg"
     }
    },
    {
@@ -398,7 +398,7 @@
    {
     "fn": "post_photo",
     "args": {
-     "photo_path": "photos/The Fault in Our Stars/the-fault-in-our-stars-aesthetic-1.jpg"
+     "photo_path": "photos/The Fault in Our Stars/the-fault-in-our-stars-aesthetic-2.jpg"
     }
    },
    {
