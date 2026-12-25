@@ -261,3 +261,12 @@
 23/12 | post-2026-12-23-pack-mental-de-champion, post-2026-12-29-le-pouvoir-du-moment-present | même œuvre déjà passée (Can't Hurt Me Black Friday 28/11 ; The Power of Now 16/11) | gardés comme aux passages précédents, signalés
 23/12 | reels #2472255 (08/01) et #2540518 (09/01) | Never Lie deux soirs de suite (déjà reels 30/11, 02/12) | signalé à Amine (hors période)
 23/12 | 24–30/12, 01, 03, 04/01 | aucun post de pack | signalé à C
+25/12 | post-2027-01-06-november-9 | slide 1 : surligneur de marque STABILO lisible (aesthetic-9) | refait au même chemin avec november-9-aesthetic-8 (livre entier, sans marque) ; ne plus utiliser aesthetic-9
+25/12 | post-2027-01-07-fi-qalbi-untha-ibriyya-ar | slide 2 : 1re ligne rognée en haut | recadrée au même chemin (box haut 0.356)
+25/12 | story-2027-01-04-4 | même visuel que la story du 02/11 (visuels-verifies/let-them-theory-1) | refaite au même chemin (story_photo, let-them-theory-aesthetic-4)
+25/12 | story-2027-01-07-4 | même visuel que la story du 08/11 (visuels-verifies/LA-1) + micro-texte IA faux sur The 5AM Club | refaite au même chemin (story_photo, 5am-club-aesthetic-3), titre « The 5AM Club »
+25/12 | post-2027-01-07-pack-racines-marocaines | même photo KIE et même pack que le post du 04/11 (64 j) ; Le Dernier Ami en vert au lieu de jaune | gardé (> 60 j), signalé à Amine
+25/12 | story-2027-01-08-1 (hors période) | même photo que la story du 02/11 (aktub-hatta-la-2-aesthetic-2) | à refaire au prochain passage
+25/12 | reel #2194616 (04/01) شمس منتصف الليل | livre et légende conformes ; 1re image = page sans couverture, ni cover_url ni thumb_offset | signalé à Amine (thumb_offset ≈ 7000 ms)
+25/12 | reel #1787822 (26/12) الليالي البيضاء | 3e reel sur ce livre (15/11, 19/12) | signalé à Amine
+25/12 | 25–30/12, 01, 03, 04/01 | aucun post de pack ; 2 stories de packs par jour ; photos de packs restantes déjà refusées ou ratées | signalé à C

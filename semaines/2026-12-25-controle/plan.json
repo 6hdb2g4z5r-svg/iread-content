@@ -1,0 +1,92 @@
+[
+ {
+  "id": "post-2027-01-06-november-9",
+  "kind": "carousel",
+  "publish_at": "2027-01-06T21:25:00+00:00",
+  "title": "November 9",
+  "caption": "📅 November 9 – Colleen Hoover\n\nFallon meets Ben, an aspiring novelist, the day before she moves across the country. They agree to meet every year on the same date, and no contact in between. Until Fallon starts to doubt whether Ben has been telling her the truth.\n\nOne day a year, one story you'll read in a night 💙 Swipe to read the page 👉\n\n📚 Also in our Colleen Hoover pack (discounted pack price)\n\n🚚 Free delivery from 3 books · Cash on delivery\n\n#iRead #ireadma #November9 #ColleenHoover #BookTok #RomanceBooks #BooksMorocco #Bookstagram\n\n👉 Order now via DM, WhatsApp or on www.iread.ma ✅",
+  "slides": [
+   {
+    "fn": "post_photo",
+    "args": {
+     "photo_path": "photos/November 9/november-9-aesthetic-8.jpg"
+    }
+   },
+   {
+    "fn": "post_page",
+    "args": {
+     "page_path": "photos/November 9/november-9-page-3.jpg",
+     "box": [
+      0.04,
+      0.35,
+      1,
+      0.627
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "post-2027-01-07-fi-qalbi-untha-ibriyya-ar",
+  "kind": "carousel",
+  "publish_at": "2027-01-07T12:00:00+00:00",
+  "title": "في قلبي أنثى عبرية",
+  "caption": "🤎 في قلبي أنثى عبرية – د. خولة حمدي\n\nبين جنوب لبنان وتونس، تتقاطع حياة ندى، الفتاة اليهودية، وريما، اليتيمة المسلمة التي تربّت في بيت يهودي. رواية مستوحاة من قصة حقيقية عن الإيمان والحب والاختيار.\n\n« هل تقبلين بالزواج من رجل مسلم؟ » اسحب لقراءة الصفحة 👈\n\n🚚 توصيل مجاني ابتداءً من 3 كتب · الدفع عند الاستلام\n\n#iRead #ireadma #في_قلبي_أنثى_عبرية #خولة_حمدي #روايات_عربية #كتب_عربية #كتب_المغرب #رواية\n\n👉 اطلبه الآن عبر الرسائل الخاصة أو واتساب أو من موقعنا www.iread.ma ✅",
+  "slides": [
+   {
+    "fn": "post_photo",
+    "args": {
+     "photo_path": "photos/في قلبي أنثى عبرية/fi-qalbi-untha-ibriyya-ar-aesthetic-2.jpg"
+    }
+   },
+   {
+    "fn": "post_page",
+    "args": {
+     "page_path": "photos/في قلبي أنثى عبرية/fi-qalbi-untha-ibriyya-ar-page-1.jpg",
+     "box": [
+      0.09,
+      0.356,
+      0.916,
+      0.826
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "story-2027-01-04-4",
+  "kind": "story",
+  "publish_at": "2027-01-04T18:30:00+00:00",
+  "title": "The Let Them Theory",
+  "slides": [
+   {
+    "fn": "story_photo",
+    "args": {
+     "photo_path": "photos/The Let Them Theory/let-them-theory-aesthetic-4.jpg",
+     "title": "The Let Them Theory",
+     "kicker": "Tonight's read",
+     "cta": "Available on iread.ma",
+     "lang": "en"
+    }
+   }
+  ]
+ },
+ {
+  "id": "story-2027-01-07-4",
+  "kind": "story",
+  "publish_at": "2027-01-07T18:30:00+00:00",
+  "title": "The 5AM Club",
+  "slides": [
+   {
+    "fn": "story_photo",
+    "args": {
+     "photo_path": "photos/The 5 AM Club/5am-club-aesthetic-3.jpg",
+     "title": "The 5AM Club",
+     "kicker": "Tonight's read",
+     "cta": "Available on iread.ma",
+     "lang": "en"
+    }
+   }
+  ]
+ }
+]
