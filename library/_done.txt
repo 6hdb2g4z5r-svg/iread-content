@@ -127,7 +127,7 @@ Men Are from Mars, Women Are from Venus | partiel
 السلام عليك يا صاحبي | ok
 Before Your Memory Fades | ok
 It Happened One Summer | ok
-One Dark Window | partiel
+One Dark Window | ok
 Kill Joy | partiel
 King of Pride | partiel
 Our Fault | partiel
@@ -355,3 +355,26 @@ Spectacular | partiel
 يسمعون حسيسها | skip
 الجريمة والعقاب (الجزءان 1 و2) | skip
 مجرة الرعب | skip
+The Cruel Prince | partiel
+Yours Truly | partiel
+Man's Search for Meaning | partiel
+The Magic of Thinking Big | partiel
+The Personal MBA | partiel
+Never Split the Difference: Negotiating As If Your Life Depended On It | partiel
+The Housemaid | partiel
+Building a StoryBrand 2.0 | skip
+Say You Swear | skip
+Games People Play | skip
+كل أزرق السماء | skip
+صمت الحملان | skip
+الإخوة كارامازوف | skip
+هكذا تكلم زرادشت | skip
+عائد إلى حيفا | skip
+فيه ما فيه | skip
+عرائس المروج | skip
+الطاعون | skip
+كليلة ودمنة | skip
+مهزلة العقل البشري | skip
+ماجدولين | skip
+رمل وزبد | skip
+عندما يقول الجسد لا | skip
