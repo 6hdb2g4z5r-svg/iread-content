@@ -1,0 +1,102 @@
+[
+ {
+  "id": "story-2026-12-27-rt1",
+  "kind": "story",
+  "publish_at": "2026-12-27T19:15:00+00:00",
+  "title": "الوحش الذي يسكنك يمكن أن يكون لطيفًا",
+  "slides": [
+   {
+    "fn": "story_photo",
+    "args": {
+     "photo_path": "photos/الوحش الذي يسكنك يمكن أن يكون لطيفًا/al-wahsh-aesthetic-1.jpg",
+     "title": "الوحش الذي يسكنك يمكن أن يكون لطيفًا",
+     "kicker": "قراءة اليوم",
+     "cta": "متوفر على iread.ma",
+     "lang": "ar"
+    }
+   }
+  ]
+ },
+ {
+  "id": "story-2026-12-28-rt1",
+  "kind": "story",
+  "publish_at": "2026-12-28T19:45:00+00:00",
+  "title": "جومانا",
+  "slides": [
+   {
+    "fn": "story_photo",
+    "args": {
+     "photo_path": "photos/جومانا/jumana-aesthetic-2.jpg",
+     "title": "جومانا",
+     "kicker": "قراءة اليوم",
+     "cta": "متوفر على iread.ma",
+     "lang": "ar"
+    }
+   }
+  ]
+ },
+ {
+  "id": "story-2026-12-29-rt1",
+  "kind": "story",
+  "publish_at": "2026-12-29T19:15:00+00:00",
+  "title": "Coup de cœur · أبابيل",
+  "slides": [
+   {
+    "fn": "story_cover_full",
+    "args": {
+     "cover_path": "couvertures/ababil.jpg",
+     "title": "أبابيل",
+     "author": "أحمد آل حمدان",
+     "tagline": "الحب هو التوأم اللطيف للموت",
+     "kicker": "اختيارنا",
+     "cta": "اطلبه عبر الرسائل",
+     "lang": "ar"
+    }
+   }
+  ]
+ },
+ {
+  "id": "story-2026-12-30-rt1",
+  "kind": "story",
+  "publish_at": "2026-12-30T19:15:00+00:00",
+  "title": "الوحش الذي يسكنك يمكن أن يكون لطيفًا",
+  "slides": [
+   {
+    "fn": "story_photo",
+    "args": {
+     "photo_path": "photos/الوحش الذي يسكنك يمكن أن يكون لطيفًا/al-wahsh-aesthetic-2.jpg",
+     "title": "الوحش الذي يسكنك يمكن أن يكون لطيفًا",
+     "kicker": "قراءة اليوم",
+     "cta": "متوفر على iread.ma",
+     "lang": "ar"
+    }
+   }
+  ]
+ },
+ {
+  "id": "story-2027-01-02-rt1",
+  "kind": "story",
+  "publish_at": "2027-01-02T19:15:00+00:00",
+  "title": "Pack · سلسلة الطين والنار",
+  "slides": [
+   {
+    "fn": "story_pack",
+    "args": {
+     "cover_paths": [
+      "couvertures/jumana.jpg",
+      "couvertures/ababil.jpg",
+      "couvertures/al-jassasa.jpg",
+      "couvertures/al-zamharir.jpg",
+      "couvertures/al-sijjil.jpg"
+     ],
+     "title": "سلسلة الطين والنار",
+     "sub": "جومانا، أبابيل وبقية السلسلة لأحمد آل حمدان",
+     "lang": "ar",
+     "dark": true,
+     "kicker": "باقة",
+     "cta": "اطلبها عبر الرسائل أو على iread.ma"
+    }
+   }
+  ]
+ }
+]
