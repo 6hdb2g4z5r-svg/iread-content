@@ -1,0 +1,54 @@
+[
+ {
+  "id": "story-2027-01-02-tw1",
+  "kind": "story",
+  "publish_at": "2027-01-02T17:15:00+00:00",
+  "title": "Extrait · Twisted Games",
+  "slides": [
+   {
+    "fn": "story_extract_full",
+    "args": {
+     "cover_path": "couvertures/twisted-games.jpg",
+     "page_path": "photos/Twisted Games/twisted-games-page-1.jpg",
+     "title": "Twisted Games",
+     "author": "Ana Huang",
+     "kicker": "Excerpt",
+     "cta": "Order via DM",
+     "lang": "en",
+     "box": [
+      0.11,
+      0.02,
+      1,
+      0.835
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "story-2027-01-04-2",
+  "kind": "story",
+  "publish_at": "2027-01-04T14:00:00+00:00",
+  "title": "Extrait · Meditations",
+  "slides": [
+   {
+    "fn": "story_extract_full",
+    "args": {
+     "cover_path": "couvertures/meditations-marcus-aurelius.jpg",
+     "page_path": "photos/Meditations/meditations-page-2.jpg",
+     "title": "Meditations",
+     "author": "Marcus Aurelius",
+     "kicker": "Excerpt",
+     "cta": "Order via DM",
+     "lang": "en",
+     "box": [
+      0,
+      0,
+      0.955,
+      0.985
+     ]
+    }
+   }
+  ]
+ }
+]

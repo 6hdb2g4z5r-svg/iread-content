@@ -64,3 +64,10 @@ PACK | off-campus | photo KIE pack-1 inutilisable (titres coupés, textes invent
 PACK | dostoevsky-en-2 | KIE raté 2 fois (citation fausse sur The Gambler ; puis 3 couvertures inventées) | 2026-12-21
 PACK | femme-de-menage | KIE raté 2 fois (micro-textes inventés ; titres 1 et 2 à moitié cachés) : prochain essai avec 3 couvertures séparées | 2026-12-21
 PACK | racines-marocaines | nouvelle photo ratée 1 fois (4 couvertures réinventées) ; kie-pack-1 reste valable | 2026-12-21
+The Housemaid Is Watching | vraie page lisible (couvertures OK, aucune page) | 2026-12-28
+Never Split the Difference: Negotiating As If Your Life Depended On It | photo de couverture de l'édition du site (page OK) | 2026-12-28
+Man's Search for Meaning | photo de couverture de l'édition du site (page OK, utilisée en extrait 10/01) | 2026-12-28
+The Power | photo de couverture de l'édition du site + vraie page de l'édition du site | 2026-12-28
+Reasons to Stay Alive | vraie page du livre (seulement des cartes citations) | 2026-12-28
+Le Prince | vraie page entière (pages actuelles : bords gauches coupés) | 2026-12-28
+1984 | vraie page de la traduction du site (traduction des pages non vérifiée) | 2026-12-28

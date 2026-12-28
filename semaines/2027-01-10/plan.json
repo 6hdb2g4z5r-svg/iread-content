@@ -1,0 +1,1446 @@
+[
+ {
+  "id": "story-2027-01-10-1",
+  "kind": "story",
+  "publish_at": "2027-01-10T10:00:00+00:00",
+  "title": "لج",
+  "slides": [
+   {
+    "fn": "story_photo",
+    "args": {
+     "photo_path": "photos/لج (ملحمة البحور السبعة 1)/lujj-aesthetic-1.jpg",
+     "title": "لج",
+     "kicker": "قراءة اليوم",
+     "cta": "متوفر على iread.ma",
+     "lang": "ar"
+    }
+   }
+  ]
+ },
+ {
+  "id": "story-2027-01-10-pk1",
+  "kind": "story",
+  "publish_at": "2027-01-10T11:15:00+00:00",
+  "title": "Pack · التعافي النفسي",
+  "slides": [
+   {
+    "fn": "story_pack",
+    "args": {
+     "cover_paths": [
+      "couvertures/jismuka-yatadhakkar-kull-shay.jpg",
+      "couvertures/al-jallad-tahta-jildi.jpg",
+      "couvertures/abi-alladhi-akrah.jpg"
+     ],
+     "title": "التعافي النفسي",
+     "sub": "ثلاثة كتب لفهم الجروح النفسية والتعافي منها",
+     "lang": "ar",
+     "dark": false,
+     "kicker": "باقة",
+     "cta": "اطلب عبر الرسائل أو على iread.ma"
+    }
+   }
+  ]
+ },
+ {
+  "id": "post-2027-01-10-start-with-why",
+  "kind": "carousel",
+  "publish_at": "2027-01-10T12:00:00+00:00",
+  "title": "Start With Why",
+  "caption": "🔥 Start With Why – Simon Sinek\n\nWhy do some people and companies inspire loyalty while others are forgotten? Simon Sinek's answer changed how millions of leaders, founders and creators think: people don't buy what you do, they buy why you do it.\n\nNew year, new projects? Start here. Swipe to read two pages from the book 👉\n\n🚚 Free delivery from 3 books · Cash on delivery\n\n#iRead #ireadma #StartWithWhy #SimonSinek #Leadership #Entrepreneur #BooksMorocco #Bookstagram\n\n👉 Order now via DM, WhatsApp or on www.iread.ma ✅",
+  "slides": [
+   {
+    "fn": "post_photo",
+    "args": {
+     "photo_path": "photos/Start With Why/start-with-why-aesthetic-3.jpg",
+     "cy": 0.5
+    }
+   },
+   {
+    "fn": "post_page",
+    "args": {
+     "page_path": "photos/Start With Why/start-with-why-page-3.jpg",
+     "box": [
+      0,
+      0,
+      1,
+      1
+     ]
+    }
+   },
+   {
+    "fn": "post_page",
+    "args": {
+     "page_path": "photos/Start With Why/start-with-why-page-1.jpg",
+     "box": [
+      0,
+      0,
+      1,
+      1
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "story-2027-01-10-pk2",
+  "kind": "story",
+  "publish_at": "2027-01-10T13:15:00+00:00",
+  "title": "Pack · Self-Discipline",
+  "slides": [
+   {
+    "fn": "story_pack",
+    "args": {
+     "cover_paths": [
+      "couvertures/no-excuses.jpg",
+      "couvertures/the-5am-club.jpg",
+      "couvertures/too-nice-for-your-own-good.jpg"
+     ],
+     "title": "Self-Discipline",
+     "sub": "Brian Tracy, Robin Sharma & Duke Robinson: routine, focus and confidence",
+     "lang": "en",
+     "dark": true,
+     "kicker": "Pack",
+     "cta": "Order via DM or on iread.ma"
+    }
+   }
+  ]
+ },
+ {
+  "id": "story-2027-01-10-2",
+  "kind": "story",
+  "publish_at": "2027-01-10T14:00:00+00:00",
+  "title": "Extrait · Man's Search for Meaning",
+  "slides": [
+   {
+    "fn": "story_extract_full",
+    "args": {
+     "cover_path": "couvertures/mans-search-for-meaning.jpg",
+     "page_path": "photos/Man's Search for Meaning/mans-search-for-meaning-page-1-redresse.jpg",
+     "title": "Man's Search for Meaning",
+     "author": "Viktor E. Frankl",
+     "kicker": "Excerpt",
+     "cta": "Order via DM",
+     "lang": "en",
+     "box": [
+      0.08,
+      0.125,
+      0.95,
+      0.648
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "story-2027-01-10-3",
+  "kind": "story",
+  "publish_at": "2027-01-10T15:45:00+00:00",
+  "title": "Coup de cœur · Comment je vois le monde",
+  "slides": [
+   {
+    "fn": "story_cover_full",
+    "args": {
+     "cover_path": "couvertures/comment-je-vois-le-monde.jpg",
+     "title": "Comment je vois le monde",
+     "author": "Albert Einstein",
+     "tagline": "La science, la paix, la liberté : Einstein raconte sa vision du monde.",
+     "kicker": "Coup de cœur",
+     "cta": "Commande en DM",
+     "lang": "fr"
+    }
+   }
+  ]
+ },
+ {
+  "id": "post-2027-01-10-alf-shams-satia",
+  "kind": "carousel",
+  "publish_at": "2027-01-10T16:30:00+00:00",
+  "title": "ألف شمس ساطعة",
+  "caption": "☀️ ألف شمس ساطعة – خالد حسيني\n\nمريم وليلى، امرأتان من جيلين مختلفين، جمعتهما الحرب في بيت واحد في كابول. رواية عن الصبر والصداقة والأمومة، وعن قوة المرأة حين يضيق العالم من حولها. من كاتب «عدّاء الطائرة الورقية».\n\n« مثل إبرة البوصلة التي تشير إلى الشمال… » اسحب لقراءة الصفحة 👈\n\n🚚 توصيل مجاني ابتداءً من 3 كتب · الدفع عند الاستلام\n\n#iRead #ireadma #ألف_شمس_ساطعة #خالد_حسيني #روايات_مترجمة #كتب_عربية #كتب_المغرب #قراءة\n\n👉 اطلبه الآن عبر الرسائل الخاصة أو واتساب أو من موقعنا www.iread.ma ✅",
+  "slides": [
+   {
+    "fn": "post_photo",
+    "args": {
+     "photo_path": "photos/ألف شمس ساطعة/alf-shams-satia-aesthetic-1.jpg",
+     "cy": 0.5
+    }
+   },
+   {
+    "fn": "post_page",
+    "args": {
+     "page_path": "photos/ألف شمس ساطعة/alf-shams-satia-page-2.jpg",
+     "box": [
+      0.02,
+      0.0,
+      0.9,
+      0.64
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "story-2027-01-10-4",
+  "kind": "story",
+  "publish_at": "2027-01-10T18:30:00+00:00",
+  "title": "Powerless",
+  "slides": [
+   {
+    "fn": "story_photo",
+    "args": {
+     "photo_path": "photos/Powerless/powerless-lauren-roberts-aesthetic-1.jpg",
+     "title": "Powerless",
+     "kicker": "Tonight's read",
+     "cta": "Available on iread.ma",
+     "lang": "en"
+    }
+   }
+  ]
+ },
+ {
+  "id": "post-2027-01-10-pack-marc-levy",
+  "kind": "post",
+  "publish_at": "2027-01-10T21:25:00+00:00",
+  "title": "Pack · Marc Levy",
+  "caption": "🍂 Pack Marc Levy\n\nQuatre romans de Marc Levy réunis : Elle & lui, Si c'était à refaire, L'étrange voyage de Monsieur Daldry et Noa. Des histoires d'amour, de hasard et de seconde chance, de Paris à New York et Istanbul. Parfait pour les soirées d'hiver sous un plaid.\n\n💸 Prix réduit en pack · Livraison gratuite dès 3 livres · Paiement à la livraison\n\n#iRead #ireadma #MarcLevy #RomanFrançais #PackLivres #LectureDuSoir #LivresMaroc #Bookstagram\n\n👉 Commandez dès maintenant via DM, WhatsApp ou sur www.iread.ma ✅",
+  "slides": [
+   {
+    "fn": "post_photo",
+    "args": {
+     "photo_path": "photos/PACK Marc Levy/marc-levy-kie-pack-hf-1.jpg",
+     "cy": 0.5
+    }
+   }
+  ]
+ },
+ {
+  "id": "story-2027-01-11-1",
+  "kind": "story",
+  "publish_at": "2027-01-11T10:00:00+00:00",
+  "title": "L'Art subtil de s'en foutre",
+  "slides": [
+   {
+    "fn": "story_photo",
+    "args": {
+     "photo_path": "photos/L'Art subtil de s'en foutre/l-art-subtil-de-s-en-foutre-aesthetic-1.jpg",
+     "title": "L'Art subtil de s'en foutre",
+     "kicker": "Lecture du jour",
+     "cta": "Disponible sur iread.ma",
+     "lang": "fr"
+    }
+   }
+  ]
+ },
+ {
+  "id": "story-2027-01-11-pk1",
+  "kind": "story",
+  "publish_at": "2027-01-11T11:15:00+00:00",
+  "title": "Pack · Nuits blanches garanties",
+  "slides": [
+   {
+    "fn": "story_pack",
+    "args": {
+     "cover_paths": [
+      "couvertures/le-roi-du-silence.jpg",
+      "couvertures/l-enfant-aux-cailloux.jpg",
+      "couvertures/la-voisine-sans-histoire.jpg"
+     ],
+     "title": "Nuits blanches garanties",
+     "sub": "Trois thrillers impossibles à lâcher avant la dernière page",
+     "lang": "fr",
+     "dark": true,
+     "kicker": "Pack",
+     "cta": "Commande en DM ou sur iread.ma"
+    }
+   }
+  ]
+ },
+ {
+  "id": "post-2027-01-11-al-ayyam-allati-sata-ti",
+  "kind": "carousel",
+  "publish_at": "2027-01-11T12:00:00+00:00",
+  "title": "الأيام التي ستأتي",
+  "caption": "🌷 الأيام التي ستأتي – ميليسا دا كوستا\n\nرواية دافئة عن البدايات الجديدة، عن الخسارة وعن الحياة التي تستمر رغم كل شيء. «لا شيء ثابت أو أبدي، كل شيء يتلاشى أو يتغير».\n\nصفحة تهدئ القلب في بداية الأسبوع، اسحب لقراءتها 👈\n\n🚚 توصيل مجاني ابتداءً من 3 كتب · الدفع عند الاستلام\n\n#iRead #ireadma #الأيام_التي_ستأتي #ميليسا_دا_كوستا #روايات_مترجمة #كتب_عربية #كتب_المغرب #قراءة\n\n👉 اطلبه الآن عبر الرسائل الخاصة أو واتساب أو من موقعنا www.iread.ma ✅",
+  "slides": [
+   {
+    "fn": "post_photo",
+    "args": {
+     "photo_path": "photos/الأيام التي ستأتي/al-ayyam-allati-sata-ti-aesthetic-5.jpg",
+     "cy": 0.5
+    }
+   },
+   {
+    "fn": "post_page",
+    "args": {
+     "page_path": "photos/الأيام التي ستأتي/al-ayyam-allati-sata-ti-page-1.jpg",
+     "box": [
+      0.08,
+      0.0,
+      1,
+      1
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "story-2027-01-11-pk2",
+  "kind": "story",
+  "publish_at": "2027-01-11T13:15:00+00:00",
+  "title": "Pack · نجيب محفوظ",
+  "slides": [
+   {
+    "fn": "story_pack",
+    "args": {
+     "cover_paths": [
+      "couvertures/malhamat-al-harafish.jpg",
+      "couvertures/awlad-haratina.jpg"
+     ],
+     "title": "نجيب محفوظ",
+     "sub": "ملحمة الحرافيش وأولاد حارتنا لصاحب نوبل",
+     "lang": "ar",
+     "dark": false,
+     "kicker": "باقة",
+     "cta": "اطلب عبر الرسائل أو على iread.ma"
+    }
+   }
+  ]
+ },
+ {
+  "id": "story-2027-01-11-2",
+  "kind": "story",
+  "publish_at": "2027-01-11T14:00:00+00:00",
+  "title": "مقتطف · صاحب الظل الطويل",
+  "slides": [
+   {
+    "fn": "story_extract_full",
+    "args": {
+     "cover_path": "couvertures/sahib-al-zill-al-tawil.jpg",
+     "page_path": "photos/صاحب الظل الطويل/sahib-al-zill-al-tawil-page-1.jpg",
+     "title": "صاحب الظل الطويل",
+     "author": "جين ويبستر",
+     "kicker": "مقتطف",
+     "cta": "اطلبه عبر الرسائل",
+     "lang": "ar",
+     "box": [
+      0.05,
+      0.345,
+      0.99,
+      0.585
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "story-2027-01-11-3",
+  "kind": "story",
+  "publish_at": "2027-01-11T15:45:00+00:00",
+  "title": "ظل الريح أم لعبة الملاك؟",
+  "slides": [
+   {
+    "fn": "story_duel",
+    "args": {
+     "cover_a": "couvertures/zill-al-rih.jpg",
+     "cover_b": "couvertures/lubat-al-malak.jpg",
+     "question": "ظل الريح أم لعبة الملاك؟",
+     "sub": "روايتان لكارلوس زافون في برشلونة الغامضة. بأيّهما تبدأ؟",
+     "cta": "أجب في الرسائل",
+     "kicker": "أيّهما تختار؟",
+     "lang": "ar"
+    }
+   }
+  ]
+ },
+ {
+  "id": "post-2027-01-11-the-cruel-prince",
+  "kind": "carousel",
+  "publish_at": "2027-01-11T16:30:00+00:00",
+  "title": "The Cruel Prince",
+  "caption": "👑 The Cruel Prince – Holly Black\n\nJude was seven when her parents were murdered and she was stolen away to the High Court of Faerie. Ten years later, she wants to belong… even if it means crossing the cruelest prince of all, Cardan. The first book of the Folk of the Air trilogy.\n\nA faerie feast, a dangerous prince, honey on her tongue: swipe to read the page 👉\n\n🚚 Free delivery from 3 books · Cash on delivery\n\n#iRead #ireadma #TheCruelPrince #HollyBlack #Romantasy #FantasyBooks #BooksMorocco #Bookstagram\n\n👉 Order now via DM, WhatsApp or on www.iread.ma ✅",
+  "slides": [
+   {
+    "fn": "post_photo",
+    "args": {
+     "photo_path": "photos/The Cruel Prince/the-cruel-prince-aesthetic-1.jpg",
+     "cy": 0.5
+    }
+   },
+   {
+    "fn": "post_page",
+    "args": {
+     "page_path": "photos/The Cruel Prince/the-cruel-prince-page-1.jpg",
+     "box": [
+      0.02,
+      0.19,
+      0.98,
+      0.99
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "story-2027-01-11-4",
+  "kind": "story",
+  "publish_at": "2027-01-11T18:30:00+00:00",
+  "title": "أزمة رجولة",
+  "slides": [
+   {
+    "fn": "story_photo",
+    "args": {
+     "photo_path": "photos/أزمة رجولة/azmat-rujula-aesthetic-1.jpg",
+     "title": "أزمة رجولة",
+     "kicker": "قراءة الليلة",
+     "cta": "متوفر على iread.ma",
+     "lang": "ar"
+    }
+   }
+  ]
+ },
+ {
+  "id": "post-2027-01-11-pack-culpables-1-3",
+  "kind": "post",
+  "publish_at": "2027-01-11T21:25:00+00:00",
+  "title": "Pack · Culpables – Tomes 1 à 3",
+  "caption": "🌅 Culpables – My Fault, Your Fault & Our Fault\n\nNoah and Nick: stepsiblings, sworn enemies… and the love story that took over BookTok and the screen. Mercedes Ron's complete trilogy in one pack, so you never have to wait for the next one.\n\n💸 Discounted as a pack · Free delivery from 3 books · Cash on delivery\n\n#iRead #ireadma #Culpables #MyFault #MercedesRon #RomanceBooks #BooksMorocco #Bookstagram\n\n👉 Order now via DM, WhatsApp or on www.iread.ma ✅",
+  "slides": [
+   {
+    "fn": "post_photo",
+    "args": {
+     "photo_path": "photos/PACK Culpables – Tomes 1 à 3/culpables-1-3-kie-pack-hf-1.jpg",
+     "cy": 0.5
+    }
+   }
+  ]
+ },
+ {
+  "id": "story-2027-01-12-1",
+  "kind": "story",
+  "publish_at": "2027-01-12T10:00:00+00:00",
+  "title": "أول مرة أتدبر القرآن",
+  "slides": [
+   {
+    "fn": "story_photo",
+    "args": {
+     "photo_path": "photos/أول مرة أتدبر القرآن/awwal-marra-atadabbar-aesthetic-2.jpg",
+     "title": "أول مرة أتدبر القرآن",
+     "kicker": "قراءة اليوم",
+     "cta": "متوفر على iread.ma",
+     "lang": "ar"
+    }
+   }
+  ]
+ },
+ {
+  "id": "story-2027-01-12-pk1",
+  "kind": "story",
+  "publish_at": "2027-01-12T11:15:00+00:00",
+  "title": "Pack · Shatter Me",
+  "slides": [
+   {
+    "fn": "story_pack",
+    "args": {
+     "cover_paths": [
+      "couvertures/shatter-me.jpg",
+      "couvertures/unravel-me.jpg",
+      "couvertures/ignite-me.jpg",
+      "couvertures/restore-me.jpg",
+      "couvertures/defy-me.jpg",
+      "couvertures/imagine-me.jpg"
+     ],
+     "title": "Shatter Me",
+     "sub": "Tahereh Mafi's cult saga, books 1 to 6",
+     "lang": "en",
+     "dark": true,
+     "kicker": "Pack",
+     "cta": "Order via DM or on iread.ma"
+    }
+   }
+  ]
+ },
+ {
+  "id": "post-2027-01-12-talk-like-ted",
+  "kind": "carousel",
+  "publish_at": "2027-01-12T12:00:00+00:00",
+  "title": "Talk Like TED",
+  "caption": "🎤 Talk Like TED – Carmine Gallo\n\nThe 9 public speaking secrets of the world's top minds, drawn from hundreds of TED talks: tell stories, teach something new, make it memorable. For students, founders and anyone who has ever been afraid of a microphone.\n\n\"Your brain never stops growing\": swipe to read the pages 👉\n\n🚚 Free delivery from 3 books · Cash on delivery\n\n#iRead #ireadma #TalkLikeTED #CarmineGallo #PublicSpeaking #SelfImprovement #BooksMorocco #Bookstagram\n\n👉 Order now via DM, WhatsApp or on www.iread.ma ✅",
+  "slides": [
+   {
+    "fn": "post_photo",
+    "args": {
+     "photo_path": "photos/Talk Like TED/talk-like-ted-aesthetic-1.jpg",
+     "cy": 0.5
+    }
+   },
+   {
+    "fn": "post_page",
+    "args": {
+     "page_path": "photos/Talk Like TED/talk-like-ted-page-4.jpg",
+     "box": [
+      0,
+      0,
+      1,
+      1
+     ]
+    }
+   },
+   {
+    "fn": "post_page",
+    "args": {
+     "page_path": "photos/Talk Like TED/talk-like-ted-page-6.jpg",
+     "box": [
+      0,
+      0,
+      1,
+      1
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "story-2027-01-12-pk2",
+  "kind": "story",
+  "publish_at": "2027-01-12T13:15:00+00:00",
+  "title": "Pack · ابدأ من جديد",
+  "slides": [
+   {
+    "fn": "story_pack",
+    "args": {
+     "cover_paths": [
+      "couvertures/al-adat-al-sabaa-lil-nas.jpg",
+      "couvertures/quwwat-aqlak-al-batin.jpg",
+      "couvertures/quwwat-al-tafkir-al-ijabi.jpg",
+      "couvertures/al-sirr-rhonda-byrne.jpg"
+     ],
+     "title": "ابدأ من جديد",
+     "sub": "أربعة كتب كلاسيكية في تطوير الذات",
+     "lang": "ar",
+     "dark": false,
+     "kicker": "باقة",
+     "cta": "اطلب عبر الرسائل أو على iread.ma"
+    }
+   }
+  ]
+ },
+ {
+  "id": "story-2027-01-12-2",
+  "kind": "story",
+  "publish_at": "2027-01-12T14:00:00+00:00",
+  "title": "Extrait · The Song of Achilles",
+  "slides": [
+   {
+    "fn": "story_extract_full",
+    "args": {
+     "cover_path": "couvertures/the-song-of-achilles.jpg",
+     "page_path": "photos/The Song of Achilles/the-song-of-achilles-page-2.jpg",
+     "title": "The Song of Achilles",
+     "author": "Madeline Miller",
+     "kicker": "Excerpt",
+     "cta": "Order via DM",
+     "lang": "en",
+     "box": [
+      0.03,
+      0.08,
+      0.92,
+      0.8
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "story-2027-01-12-3",
+  "kind": "story",
+  "publish_at": "2027-01-12T15:45:00+00:00",
+  "title": "اختيارنا · كافكا على الشاطئ",
+  "slides": [
+   {
+    "fn": "story_cover_full",
+    "args": {
+     "cover_path": "couvertures/kafka-ala-al-shati.jpg",
+     "title": "كافكا على الشاطئ",
+     "author": "هاروكي موراكامي",
+     "tagline": "فتى يهرب من بيته، ورجل عجوز يكلّم القطط… رواية لا تُنسى",
+     "kicker": "اختيارنا",
+     "cta": "اطلبه عبر الرسائل",
+     "lang": "ar"
+    }
+   }
+  ]
+ },
+ {
+  "id": "post-2027-01-12-tales-from-the-cafe",
+  "kind": "carousel",
+  "publish_at": "2027-01-12T16:30:00+00:00",
+  "title": "Tales from the Cafe",
+  "caption": "☕ Tales from the Cafe – Toshikazu Kawaguchi\n\nIn a small Tokyo café, one chair lets you travel back in time… as long as you return before your coffee gets cold. Four new visitors, four reunions, and a lot of quiet hope. Book 2 of the Before the Coffee Gets Cold series.\n\n\"Drink the coffee before it gets cold.\" Swipe to read the page 👉\n\n🚚 Free delivery from 3 books · Cash on delivery\n\n#iRead #ireadma #TalesFromTheCafe #BeforeTheCoffeeGetsCold #ToshikazuKawaguchi #JapaneseFiction #BooksMorocco #Bookstagram\n\n👉 Order now via DM, WhatsApp or on www.iread.ma ✅",
+  "slides": [
+   {
+    "fn": "post_photo",
+    "args": {
+     "photo_path": "photos/Tales from the Cafe/tales-from-the-cafe-aesthetic-3.jpg",
+     "cy": 0.5
+    }
+   },
+   {
+    "fn": "post_page",
+    "args": {
+     "page_path": "photos/Tales from the Cafe/tales-from-the-cafe-page-2.jpg",
+     "box": [
+      0.03,
+      0,
+      0.97,
+      1
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "story-2027-01-12-4",
+  "kind": "story",
+  "publish_at": "2027-01-12T18:30:00+00:00",
+  "title": "Part of Your World",
+  "slides": [
+   {
+    "fn": "story_photo",
+    "args": {
+     "photo_path": "photos/Part of Your World/part-of-your-world-aesthetic-2.jpg",
+     "title": "Part of Your World",
+     "kicker": "Tonight's read",
+     "cta": "Available on iread.ma",
+     "lang": "en"
+    }
+   }
+  ]
+ },
+ {
+  "id": "post-2027-01-12-pack-thrillers-psy-ar",
+  "kind": "post",
+  "publish_at": "2027-01-12T21:25:00+00:00",
+  "title": "Pack · Thrillers psychologiques (arabe)",
+  "caption": "🌧️ باقة الإثارة النفسية\n\nالخادمة لفريدا ماكفادن، المريضة الصامتة لأليكس ميكايليديس، ومتلازمة فريجولي لمنال معشي: ثلاث روايات من النوع الذي لا تستطيع تركه قبل الصفحة الأخيرة. جديدنا لعشاق التشويق.\n\n💸 ثمن مخفض في الباقة · توصيل مجاني ابتداءً من 3 كتب · الدفع عند الاستلام\n\n#iRead #ireadma #الخادمة #المريضة_الصامتة #متلازمة_فريجولي #روايات_إثارة #كتب_المغرب #باقة_كتب\n\n👉 اطلبها الآن عبر الرسائل الخاصة أو واتساب أو من موقعنا www.iread.ma ✅",
+  "slides": [
+   {
+    "fn": "post_photo",
+    "args": {
+     "photo_path": "photos/PACK Thrillers psychologiques (arabe)/thrillers-psy-ar-kie-pack-hf-1.jpg",
+     "cy": 0.5
+    }
+   }
+  ]
+ },
+ {
+  "id": "story-2027-01-13-1",
+  "kind": "story",
+  "publish_at": "2027-01-13T10:00:00+00:00",
+  "title": "The First 90 Days",
+  "slides": [
+   {
+    "fn": "story_photo",
+    "args": {
+     "photo_path": "photos/The First 90 Days/the-first-90-days-aesthetic-1.jpg",
+     "title": "The First 90 Days",
+     "kicker": "Read of the day",
+     "cta": "Available on iread.ma",
+     "lang": "en"
+    }
+   }
+  ]
+ },
+ {
+  "id": "story-2027-01-13-pk1",
+  "kind": "story",
+  "publish_at": "2027-01-13T11:15:00+00:00",
+  "title": "Pack · Dose de bonne humeur",
+  "slides": [
+   {
+    "fn": "story_pack",
+    "args": {
+     "cover_paths": [
+      "couvertures/le-bazar-du-zebre-a-pois.jpg",
+      "couvertures/cupidon-a-des-ailes-en-carton.jpg",
+      "couvertures/le-spleen-du-pop-corn.jpg"
+     ],
+     "title": "Dose de bonne humeur",
+     "sub": "Trois romans feel-good de Raphaëlle Giordano",
+     "lang": "fr",
+     "dark": false,
+     "kicker": "Pack",
+     "cta": "Commande en DM ou sur iread.ma"
+    }
+   }
+  ]
+ },
+ {
+  "id": "post-2027-01-13-la-librairie-de-teheran",
+  "kind": "carousel",
+  "publish_at": "2027-01-13T12:00:00+00:00",
+  "title": "La Librairie de Téhéran",
+  "caption": "📚 La Librairie de Téhéran – Marjan Kamali\n\nTéhéran, 1953. Dans une petite librairie, Roya rencontre Bahman, un jeune idéaliste. Ils se promettent tout, puis l'Histoire les sépare… pendant soixante ans. Une histoire d'amour aux deux parfums, l'Iran et l'Amérique.\n\nUn poème de Rûmî sur la première page d'un carnet : lisez la suite en glissant 👉\n\n🚚 Livraison gratuite dès 3 livres · Paiement à la livraison\n\n#iRead #ireadma #LaLibrairieDeTeheran #MarjanKamali #RomanDAmour #LectureDuSoir #LivresMaroc #Bookstagram\n\n👉 Commandez dès maintenant via DM, WhatsApp ou sur www.iread.ma ✅",
+  "slides": [
+   {
+    "fn": "post_photo",
+    "args": {
+     "photo_path": "photos/La Librairie de Téhéran/la-librairie-de-teheran-aesthetic-5.jpg",
+     "cy": 0.5
+    }
+   },
+   {
+    "fn": "post_page",
+    "args": {
+     "page_path": "photos/La Librairie de Téhéran/la-librairie-de-teheran-page-1.jpg",
+     "box": [
+      0.14,
+      0.44,
+      0.93,
+      0.745
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "story-2027-01-13-pk2",
+  "kind": "story",
+  "publish_at": "2027-01-13T13:15:00+00:00",
+  "title": "Pack · Dostoevsky",
+  "slides": [
+   {
+    "fn": "story_pack",
+    "args": {
+     "cover_paths": [
+      "couvertures/the-double.jpg",
+      "couvertures/poor-folk.jpg"
+     ],
+     "title": "Dostoevsky",
+     "sub": "The Double and Poor Folk: the early Dostoevsky",
+     "lang": "en",
+     "dark": true,
+     "kicker": "Pack",
+     "cta": "Order via DM or on iread.ma"
+    }
+   }
+  ]
+ },
+ {
+  "id": "story-2027-01-13-2",
+  "kind": "story",
+  "publish_at": "2027-01-13T14:00:00+00:00",
+  "title": "Extrait · For One More Day",
+  "slides": [
+   {
+    "fn": "story_extract_full",
+    "args": {
+     "cover_path": "couvertures/for-one-more-day.jpg",
+     "page_path": "photos/For One More Day/for-one-more-day-page-3.jpg",
+     "title": "For One More Day",
+     "author": "Mitch Albom",
+     "kicker": "Excerpt",
+     "cta": "Order via DM",
+     "lang": "en",
+     "box": [
+      0.27,
+      0.26,
+      1,
+      0.8
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "story-2027-01-13-3",
+  "kind": "story",
+  "publish_at": "2027-01-13T15:45:00+00:00",
+  "title": "Les amants de Casablanca ou Samarcande ?",
+  "slides": [
+   {
+    "fn": "story_duel",
+    "args": {
+     "cover_a": "couvertures/les-amants-de-casablanca.jpg",
+     "cover_b": "couvertures/samarcande.jpg",
+     "question": "Les amants de Casablanca ou Samarcande ?",
+     "sub": "Ben Jelloun ou Maalouf : lequel ouvrez-vous ce soir ?",
+     "cta": "Réponds en message",
+     "kicker": "A ou B ?",
+     "lang": "fr"
+    }
+   }
+  ]
+ },
+ {
+  "id": "post-2027-01-13-yours-truly",
+  "kind": "carousel",
+  "publish_at": "2027-01-13T16:30:00+00:00",
+  "title": "Yours Truly",
+  "caption": "💌 Yours Truly – Abby Jimenez\n\nDr. Briana Ortiz's life is falling apart, and the new doctor at the hospital is not helping. Then he writes her a letter… A funny, tender, swoony romance about letting someone love all the broken pieces.\n\n\"We are a mosaic.\" Swipe to read the page 👉\n\n🚚 Free delivery from 3 books · Cash on delivery\n\n#iRead #ireadma #YoursTruly #AbbyJimenez #RomanceBooks #RomCom #BooksMorocco #Bookstagram\n\n👉 Order now via DM, WhatsApp or on www.iread.ma ✅",
+  "slides": [
+   {
+    "fn": "post_photo",
+    "args": {
+     "photo_path": "photos/Yours Truly/yours-truly-aesthetic-1.jpg",
+     "cy": 0.5
+    }
+   },
+   {
+    "fn": "post_page",
+    "args": {
+     "page_path": "photos/Yours Truly/yours-truly-page-1.jpg",
+     "box": [
+      0.03,
+      0.43,
+      0.97,
+      1
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "story-2027-01-13-4",
+  "kind": "story",
+  "publish_at": "2027-01-13T18:30:00+00:00",
+  "title": "قواعد جارتين",
+  "slides": [
+   {
+    "fn": "story_photo",
+    "args": {
+     "photo_path": "photos/قواعد جارتين/qawaid-jartin-aesthetic-2.jpg",
+     "title": "قواعد جارتين",
+     "kicker": "قراءة الليلة",
+     "cta": "متوفر على iread.ma",
+     "lang": "ar"
+    }
+   }
+  ]
+ },
+ {
+  "id": "post-2027-01-13-pack-kingdom-of-the-wicked-ar",
+  "kind": "post",
+  "publish_at": "2027-01-13T21:25:00+00:00",
+  "title": "Pack · Trilogie Kingdom of the Wicked",
+  "caption": "🥀 ثلاثية مملكة الأشرار – كيري مانيسكالكو\n\nمملكة الأشرار، مملكة الملعونين ومملكة المرعبين: إميليا تبحث عن قاتل أختها، فتعقد صفقة مع أمير من أمراء الجحيم… فانتازيا مظلمة ورومانسية تحبس الأنفاس، الثلاثية كاملة في باقة واحدة.\n\n💸 ثمن مخفض في الباقة · توصيل مجاني ابتداءً من 3 كتب · الدفع عند الاستلام\n\n#iRead #ireadma #مملكة_الأشرار #كيري_مانيسكالكو #روايات_فانتازيا #روايات_مترجمة #كتب_المغرب #باقة_كتب\n\n👉 اطلبها الآن عبر الرسائل الخاصة أو واتساب أو من موقعنا www.iread.ma ✅",
+  "slides": [
+   {
+    "fn": "post_photo",
+    "args": {
+     "photo_path": "photos/PACK Trilogie Kingdom of the Wicked/kingdom-of-the-wicked-ar-kie-pack-hf-1.jpg",
+     "cy": 0.5
+    }
+   }
+  ]
+ },
+ {
+  "id": "story-2027-01-14-1",
+  "kind": "story",
+  "publish_at": "2027-01-14T10:00:00+00:00",
+  "title": "Le Roi du silence",
+  "slides": [
+   {
+    "fn": "story_photo",
+    "args": {
+     "photo_path": "photos/Le Roi du silence/le-roi-du-silence-kie-aesthetic-1.jpg",
+     "title": "Le Roi du silence",
+     "kicker": "Lecture du jour",
+     "cta": "Disponible sur iread.ma",
+     "lang": "fr"
+    }
+   }
+  ]
+ },
+ {
+  "id": "story-2027-01-14-pk1",
+  "kind": "story",
+  "publish_at": "2027-01-14T11:15:00+00:00",
+  "title": "Pack · روبرت غرين",
+  "slides": [
+   {
+    "fn": "story_pack",
+    "args": {
+     "cover_paths": [
+      "couvertures/qawaid-al-satwa.jpg",
+      "couvertures/qawanin-al-tabia-al-bashariya.jpg",
+      "couvertures/al-itqan.jpg",
+      "couvertures/33-istratijiya-lil-harb.jpg"
+     ],
+     "title": "روبرت غرين",
+     "sub": "القوة، الإتقان، الطبيعة البشرية والاستراتيجية",
+     "lang": "ar",
+     "dark": true,
+     "kicker": "باقة",
+     "cta": "اطلب عبر الرسائل أو على iread.ma"
+    }
+   }
+  ]
+ },
+ {
+  "id": "post-2027-01-14-alaqat-khatira",
+  "kind": "carousel",
+  "publish_at": "2027-01-14T12:00:00+00:00",
+  "title": "علاقات خطرة",
+  "caption": "🌿 علاقات خطرة – د. محمد طه\n\nكيف نعرف أن علاقة ما تؤذينا؟ لماذا نتعلق بمن يستنزفنا؟ يشرح الطبيب النفسي محمد طه بلغة قريبة وبسيطة أنواع العلاقات المؤذية، وكيف نحمي أنفسنا ونبني علاقات صحية.\n\n« ما ينفعش يكون أي حد هو المصدر الوحيد لكل حاجة » اسحب لقراءة الصفحة 👈\n\n🚚 توصيل مجاني ابتداءً من 3 كتب · الدفع عند الاستلام\n\n#iRead #ireadma #علاقات_خطرة #محمد_طه #علم_النفس #تطوير_الذات #كتب_المغرب #كتب_عربية\n\n👉 اطلبه الآن عبر الرسائل الخاصة أو واتساب أو من موقعنا www.iread.ma ✅",
+  "slides": [
+   {
+    "fn": "post_photo",
+    "args": {
+     "photo_path": "photos/علاقات خطرة/alaqat-khatira-aesthetic-1.jpg",
+     "cy": 0.5
+    }
+   },
+   {
+    "fn": "post_page",
+    "args": {
+     "page_path": "photos/علاقات خطرة/alaqat-khatira-page-1.jpg",
+     "box": [
+      0,
+      0,
+      1,
+      0.52
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "story-2027-01-14-pk2",
+  "kind": "story",
+  "publish_at": "2027-01-14T13:15:00+00:00",
+  "title": "Pack · Startup Starter Kit",
+  "slides": [
+   {
+    "fn": "story_pack",
+    "args": {
+     "cover_paths": [
+      "couvertures/zero-to-one.jpg",
+      "couvertures/the-lean-startup.jpg",
+      "couvertures/start-with-why.jpg",
+      "couvertures/100m-leads.jpg"
+     ],
+     "title": "Startup Starter Kit",
+     "sub": "Launch, sell and find your first customers",
+     "lang": "en",
+     "dark": true,
+     "kicker": "Pack",
+     "cta": "Order via DM or on iread.ma"
+    }
+   }
+  ]
+ },
+ {
+  "id": "story-2027-01-14-2",
+  "kind": "story",
+  "publish_at": "2027-01-14T14:00:00+00:00",
+  "title": "Extrait · The Way I Used to Be",
+  "slides": [
+   {
+    "fn": "story_extract_full",
+    "args": {
+     "cover_path": "couvertures/the-way-i-used-to-be.jpg",
+     "page_path": "photos/The Way I Used to Be/the-way-i-used-to-be-page-2.jpg",
+     "title": "The Way I Used to Be",
+     "author": "Amber Smith",
+     "kicker": "Excerpt",
+     "cta": "Order via DM",
+     "lang": "en",
+     "box": [
+      0.02,
+      0,
+      0.925,
+      1
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "story-2027-01-14-3",
+  "kind": "story",
+  "publish_at": "2027-01-14T15:45:00+00:00",
+  "title": "Coup de cœur · L'Âge de la connaissance",
+  "slides": [
+   {
+    "fn": "story_cover_full",
+    "args": {
+     "cover_path": "couvertures/l-age-de-la-connaissance.jpg",
+     "title": "L'Âge de la connaissance",
+     "author": "Idriss Aberkane",
+     "tagline": "Et si la connaissance était la ressource la plus précieuse du siècle ?",
+     "kicker": "Coup de cœur",
+     "cta": "Commande en DM",
+     "lang": "fr"
+    }
+   }
+  ]
+ },
+ {
+  "id": "post-2027-01-14-the-stranger",
+  "kind": "carousel",
+  "publish_at": "2027-01-14T16:30:00+00:00",
+  "title": "The Stranger",
+  "caption": "☀️ The Stranger – Albert Camus\n\n\"Maman died today. Or yesterday maybe, I don't know.\" Meursault doesn't cry at his mother's funeral, and a few weeks later, under a blinding Algerian sun, everything changes. A short, haunting classic that still asks the biggest questions.\n\nSwipe to read the page 👉\n\n🚚 Free delivery from 3 books · Cash on delivery\n\n#iRead #ireadma #TheStranger #AlbertCamus #ClassicBooks #Philosophy #BooksMorocco #Bookstagram\n\n👉 Order now via DM, WhatsApp or on www.iread.ma ✅",
+  "slides": [
+   {
+    "fn": "post_photo",
+    "args": {
+     "photo_path": "photos/The Stranger/the-stranger-aesthetic-2.jpg",
+     "cy": 0.5
+    }
+   },
+   {
+    "fn": "post_page",
+    "args": {
+     "page_path": "photos/The Stranger/the-stranger-page-1.jpg",
+     "box": [
+      0,
+      0,
+      1,
+      1
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "story-2027-01-14-4",
+  "kind": "story",
+  "publish_at": "2027-01-14T18:30:00+00:00",
+  "title": "Harry Potter and the Cursed Child",
+  "slides": [
+   {
+    "fn": "story_photo",
+    "args": {
+     "photo_path": "photos/Harry Potter and the Cursed Child/harry-potter-cursed-child-aesthetic-1.jpg",
+     "title": "Harry Potter and the Cursed Child",
+     "kicker": "Tonight's read",
+     "cta": "Available on iread.ma",
+     "lang": "en"
+    }
+   }
+  ]
+ },
+ {
+  "id": "post-2027-01-14-pack-femme-de-menage",
+  "kind": "post",
+  "publish_at": "2027-01-14T21:25:00+00:00",
+  "title": "Pack · La Femme de ménage",
+  "caption": "🗝️ Pack La Femme de ménage – Freida McFadden\n\nLa Femme de ménage, Les Secrets de la femme de ménage et La Femme de ménage voit tout : la trilogie qui a rendu des millions de lecteurs accros. Millie voit tout, entend tout… et ne dit rien. Trois tomes, trois nuits blanches.\n\n💸 Prix réduit en pack · Livraison gratuite dès 3 livres · Paiement à la livraison\n\n#iRead #ireadma #LaFemmeDeMenage #FreidaMcFadden #Thriller #PackLivres #LivresMaroc #Bookstagram\n\n👉 Commandez dès maintenant via DM, WhatsApp ou sur www.iread.ma ✅",
+  "slides": [
+   {
+    "fn": "post_photo",
+    "args": {
+     "photo_path": "photos/PACK La Femme de ménage/femme-de-menage-kie-pack-2.jpg",
+     "cy": 0.5
+    }
+   }
+  ]
+ },
+ {
+  "id": "story-2027-01-15-1",
+  "kind": "story",
+  "publish_at": "2027-01-15T10:00:00+00:00",
+  "title": "الزمهرير",
+  "slides": [
+   {
+    "fn": "story_photo",
+    "args": {
+     "photo_path": "photos/الزمهرير/al-zamharir-aesthetic-3.jpg",
+     "title": "الزمهرير",
+     "kicker": "قراءة اليوم",
+     "cta": "متوفر على iread.ma",
+     "lang": "ar"
+    }
+   }
+  ]
+ },
+ {
+  "id": "story-2027-01-15-pk1",
+  "kind": "story",
+  "publish_at": "2027-01-15T11:15:00+00:00",
+  "title": "Pack · Musso Addict",
+  "slides": [
+   {
+    "fn": "story_pack",
+    "args": {
+     "cover_paths": [
+      "couvertures/un-appartement-a-paris.jpg",
+      "couvertures/sept-ans-apres.jpg",
+      "couvertures/la-fille-de-papier.jpg",
+      "couvertures/que-serais-je-sans-toi.jpg",
+      "couvertures/je-reviens-te-chercher.jpg",
+      "couvertures/sauve-moi.jpg"
+     ],
+     "title": "Musso Addict",
+     "sub": "Six romans de Guillaume Musso, entre suspense, amour et destin",
+     "lang": "fr",
+     "dark": true,
+     "kicker": "Pack",
+     "cta": "Commande en DM ou sur iread.ma"
+    }
+   }
+  ]
+ },
+ {
+  "id": "post-2027-01-15-the-magic-of-thinking-big",
+  "kind": "carousel",
+  "publish_at": "2027-01-15T12:00:00+00:00",
+  "title": "The Magic of Thinking Big",
+  "caption": "🚀 The Magic of Thinking Big – David J. Schwartz\n\nMore than 6 million readers have used this classic to change the way they think about success: believe you can succeed, cure yourself of excuses, think big about your goals. Simple, practical, and still powerful.\n\nChapter 1, \"Believe you can succeed and you will\": swipe to read it 👉\n\n🚚 Free delivery from 3 books · Cash on delivery\n\n#iRead #ireadma #TheMagicOfThinkingBig #DavidSchwartz #Mindset #SelfImprovement #BooksMorocco #Bookstagram\n\n👉 Order now via DM, WhatsApp or on www.iread.ma ✅",
+  "slides": [
+   {
+    "fn": "post_photo",
+    "args": {
+     "photo_path": "photos/The Magic of Thinking Big/the-magic-of-thinking-big-aesthetic-1.jpg",
+     "cy": 0.5
+    }
+   },
+   {
+    "fn": "post_page",
+    "args": {
+     "page_path": "photos/The Magic of Thinking Big/the-magic-of-thinking-big-page-1.jpg",
+     "box": [
+      0.05,
+      0.02,
+      0.99,
+      0.93
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "story-2027-01-15-pk2",
+  "kind": "story",
+  "publish_at": "2027-01-15T13:15:00+00:00",
+  "title": "Pack · Into Darkness",
+  "slides": [
+   {
+    "fn": "story_pack",
+    "args": {
+     "cover_paths": [
+      "couvertures/lights-out.jpg",
+      "couvertures/game-on.jpg"
+     ],
+     "title": "Into Darkness",
+     "sub": "Lights Out and Game On by Navessa Allen (18+)",
+     "lang": "en",
+     "dark": true,
+     "kicker": "Pack",
+     "cta": "Order via DM or on iread.ma"
+    }
+   }
+  ]
+ },
+ {
+  "id": "story-2027-01-15-2",
+  "kind": "story",
+  "publish_at": "2027-01-15T14:00:00+00:00",
+  "title": "Extrait · The Body Keeps the Score",
+  "slides": [
+   {
+    "fn": "story_extract_full",
+    "args": {
+     "cover_path": "couvertures/the-body-keeps-the-score.jpg",
+     "page_path": "photos/The Body Keeps the Score/the-body-keeps-the-score-page-1.jpg",
+     "title": "The Body Keeps the Score",
+     "author": "Bessel van der Kolk",
+     "kicker": "Excerpt",
+     "cta": "Order via DM",
+     "lang": "en",
+     "box": [
+      0,
+      0.19,
+      1,
+      0.995
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "story-2027-01-15-3",
+  "kind": "story",
+  "publish_at": "2027-01-15T15:45:00+00:00",
+  "title": "Heartless or The House Saphir?",
+  "slides": [
+   {
+    "fn": "story_duel",
+    "args": {
+     "cover_a": "couvertures/heartless-marissa-meyer.jpg",
+     "cover_b": "couvertures/the-house-saphir.jpg",
+     "question": "Heartless or The House Saphir?",
+     "sub": "Two dark fairy tales by Marissa Meyer. Which one tonight?",
+     "cta": "Reply in DM",
+     "kicker": "A or B?",
+     "lang": "en"
+    }
+   }
+  ]
+ },
+ {
+  "id": "post-2027-01-15-the-wicked-king",
+  "kind": "carousel",
+  "publish_at": "2027-01-15T16:30:00+00:00",
+  "title": "The Wicked King",
+  "caption": "🗡️ The Wicked King – Holly Black\n\nJude has bound the wicked king Cardan to her for a year and a day. Now she has to keep the throne… and her heart. Book 2 of the Folk of the Air, more twists, more scheming, more Cardan.\n\nSwipe to read the page 👉\n\n🚚 Free delivery from 3 books · Cash on delivery\n\n#iRead #ireadma #TheWickedKing #HollyBlack #Romantasy #FantasyBooks #BooksMorocco #Bookstagram\n\n👉 Order now via DM, WhatsApp or on www.iread.ma ✅",
+  "slides": [
+   {
+    "fn": "post_photo",
+    "args": {
+     "photo_path": "photos/The Wicked King/wicked-king-aesthetic-6.jpg",
+     "cy": 0.5
+    }
+   },
+   {
+    "fn": "post_page",
+    "args": {
+     "page_path": "photos/The Wicked King/wicked-king-page-1.jpg",
+     "box": [
+      0,
+      0.135,
+      1,
+      0.995
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "story-2027-01-15-4",
+  "kind": "story",
+  "publish_at": "2027-01-15T18:30:00+00:00",
+  "title": "The Double",
+  "slides": [
+   {
+    "fn": "story_photo",
+    "args": {
+     "photo_path": "photos/The Double/the-double-kie-aesthetic-1.jpg",
+     "title": "The Double",
+     "kicker": "Tonight's read",
+     "cta": "Available on iread.ma",
+     "lang": "en"
+    }
+   }
+  ]
+ },
+ {
+  "id": "post-2027-01-15-pack-sira-ar",
+  "kind": "post",
+  "publish_at": "2027-01-15T21:25:00+00:00",
+  "title": "Pack · Sur les pas du Prophète",
+  "caption": "🌙 باقة على خطى النبي ﷺ\n\nعلى منهاج النبوة، السلام عليك يا صاحبي، عندما التقيت عمر بن الخطاب لأدهم شرقاوي، ومدرسة محمد ﷺ لجهاد الترباني: أربعة كتب تقرّبك من السيرة ومن الصحابة بأسلوب قصصي جميل. جمعة مباركة.\n\n💸 ثمن مخفض في الباقة · توصيل مجاني ابتداءً من 3 كتب · الدفع عند الاستلام\n\n#iRead #ireadma #السيرة_النبوية #أدهم_شرقاوي #مدرسة_محمد #كتب_إسلامية #كتب_المغرب #باقة_كتب\n\n👉 اطلبها الآن عبر الرسائل الخاصة أو واتساب أو من موقعنا www.iread.ma ✅",
+  "slides": [
+   {
+    "fn": "post_photo",
+    "args": {
+     "photo_path": "photos/PACK Sur les pas du Prophète/sira-ar-kie-pack-hf-1.jpg",
+     "cy": 0.5
+    }
+   }
+  ]
+ },
+ {
+  "id": "story-2027-01-16-1",
+  "kind": "story",
+  "publish_at": "2027-01-16T10:00:00+00:00",
+  "title": "Blue Lock – Tome 1",
+  "slides": [
+   {
+    "fn": "story_photo",
+    "args": {
+     "photo_path": "photos/Blue Lock – Tome 1/blue-lock-1-aesthetic-1.jpg",
+     "title": "Blue Lock – Tome 1",
+     "kicker": "Lecture du jour",
+     "cta": "Disponible sur iread.ma",
+     "lang": "fr"
+    }
+   }
+  ]
+ },
+ {
+  "id": "story-2027-01-16-pk1",
+  "kind": "story",
+  "publish_at": "2027-01-16T11:15:00+00:00",
+  "title": "Pack · If Love",
+  "slides": [
+   {
+    "fn": "story_pack",
+    "args": {
+     "cover_paths": [
+      "couvertures/if-we-ever-meet-again.jpg",
+      "couvertures/if-the-sun-never-sets.jpg",
+      "couvertures/if-love-had-a-price.jpg",
+      "couvertures/if-we-were-perfect.jpg"
+     ],
+     "title": "If Love",
+     "sub": "Ana Huang's complete If Love series, books 1 to 4",
+     "lang": "en",
+     "dark": true,
+     "kicker": "Pack",
+     "cta": "Order via DM or on iread.ma"
+    }
+   }
+  ]
+ },
+ {
+  "id": "post-2027-01-16-it-happened-one-summer",
+  "kind": "carousel",
+  "publish_at": "2027-01-16T12:00:00+00:00",
+  "title": "It Happened One Summer",
+  "caption": "🌊 It Happened One Summer – Tessa Bailey\n\nLA party girl Piper is exiled to a tiny fishing town… where a grumpy sea captain named Brendan wants nothing to do with her. Sun, sea, banter and a slow burn that will warm up your winter.\n\nSwipe to read the page 👉\n\n🚚 Free delivery from 3 books · Cash on delivery\n\n#iRead #ireadma #ItHappenedOneSummer #TessaBailey #RomCom #RomanceBooks #BooksMorocco #Bookstagram\n\n👉 Order now via DM, WhatsApp or on www.iread.ma ✅",
+  "slides": [
+   {
+    "fn": "post_photo",
+    "args": {
+     "photo_path": "photos/It Happened One Summer/it-happened-one-summer-aesthetic-4.jpg",
+     "cy": 0.5
+    }
+   },
+   {
+    "fn": "post_page",
+    "args": {
+     "page_path": "photos/It Happened One Summer/it-happened-one-summer-page-3.jpg",
+     "box": [
+      0.06,
+      0,
+      0.95,
+      1
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "story-2027-01-16-pk2",
+  "kind": "story",
+  "publish_at": "2027-01-16T13:15:00+00:00",
+  "title": "Pack · أنا هي الحرب",
+  "slides": [
+   {
+    "fn": "story_pack",
+    "args": {
+     "cover_paths": [
+      "couvertures/al-arsh-al-aswad.jpg",
+      "couvertures/mamlakat-al-kawabis.jpg"
+     ],
+     "title": "أنا هي الحرب",
+     "sub": "العرش الأسود ومملكة الكوابيس والضباب",
+     "lang": "ar",
+     "dark": true,
+     "kicker": "باقة",
+     "cta": "اطلب عبر الرسائل أو على iread.ma"
+    }
+   }
+  ]
+ },
+ {
+  "id": "story-2027-01-16-2",
+  "kind": "story",
+  "publish_at": "2027-01-16T14:00:00+00:00",
+  "title": "Extrait · Shadow and Bone",
+  "slides": [
+   {
+    "fn": "story_extract_full",
+    "args": {
+     "cover_path": "couvertures/shadow-and-bone.jpg",
+     "page_path": "photos/Shadow and Bone/shadow-and-bone-page-1.jpg",
+     "title": "Shadow and Bone",
+     "author": "Leigh Bardugo",
+     "kicker": "Excerpt",
+     "cta": "Order via DM",
+     "lang": "en",
+     "box": [
+      0.05,
+      0.245,
+      1,
+      0.805
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "story-2027-01-16-3",
+  "kind": "story",
+  "publish_at": "2027-01-16T15:45:00+00:00",
+  "title": "اختيارنا · أولاد حارتنا",
+  "slides": [
+   {
+    "fn": "story_cover_full",
+    "args": {
+     "cover_path": "couvertures/awlad-haratina.jpg",
+     "title": "أولاد حارتنا",
+     "author": "نجيب محفوظ",
+     "tagline": "الرواية التي أثارت الجدل، من صاحب جائزة نوبل",
+     "kicker": "اختيارنا",
+     "cta": "اطلبه عبر الرسائل",
+     "lang": "ar"
+    }
+   }
+  ]
+ },
+ {
+  "id": "post-2027-01-16-no-longer-human",
+  "kind": "carousel",
+  "publish_at": "2027-01-16T16:30:00+00:00",
+  "title": "No Longer Human",
+  "caption": "🖤 No Longer Human – Osamu Dazai\n\nThe confessions of Ōba Yōzō, a man who hides behind a clown's mask because he cannot understand other people. One of the most-read novels in Japan, short, raw and unforgettable.\n\nSwipe to read the page 👉\n\n🚚 Free delivery from 3 books · Cash on delivery\n\n#iRead #ireadma #NoLongerHuman #OsamuDazai #JapaneseLiterature #ClassicBooks #BooksMorocco #Bookstagram\n\n👉 Order now via DM, WhatsApp or on www.iread.ma ✅",
+  "slides": [
+   {
+    "fn": "post_photo",
+    "args": {
+     "photo_path": "photos/No Longer Human/no-longer-human-aesthetic-1-4x5.jpg",
+     "cy": 0.5
+    }
+   },
+   {
+    "fn": "post_page",
+    "args": {
+     "page_path": "photos/No Longer Human/no-longer-human-page-2.jpg",
+     "box": [
+      0,
+      0,
+      1,
+      1
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "story-2027-01-16-4",
+  "kind": "story",
+  "publish_at": "2027-01-16T18:30:00+00:00",
+  "title": "قنديشة",
+  "slides": [
+   {
+    "fn": "story_photo",
+    "args": {
+     "photo_path": "photos/قنديشة: اللعنة المدفونة/qandisha-kie-aesthetic-1.jpg",
+     "title": "قنديشة",
+     "kicker": "قراءة الليلة",
+     "cta": "متوفر على iread.ma",
+     "lang": "ar"
+    }
+   }
+  ]
+ },
+ {
+  "id": "post-2027-01-16-pack-al-hamdan-box",
+  "kind": "post",
+  "publish_at": "2027-01-16T21:25:00+00:00",
+  "title": "Pack · أحمد آل حمدان",
+  "caption": "📖 باقة أحمد آل حمدان\n\nأبابيل، السجيل وآرسس: ثلاث روايات من عالم أحمد آل حمدان، بين الحب والفانتازيا والمغامرة. جديدنا لعشاق «سلسلة الطين والنار»، الكتب الثلاثة معًا في باقة واحدة.\n\n💸 ثمن مخفض في الباقة · توصيل مجاني ابتداءً من 3 كتب · الدفع عند الاستلام\n\n#iRead #ireadma #أحمد_آل_حمدان #أبابيل #السجيل #آرسس #كتب_المغرب #باقة_كتب\n\n👉 اطلبها الآن عبر الرسائل الخاصة أو واتساب أو من موقعنا www.iread.ma ✅",
+  "slides": [
+   {
+    "fn": "post_photo",
+    "args": {
+     "photo_path": "photos/PACK أحمد آل حمدان/al-hamdan-box-kie-pack-hf-2.jpg",
+     "cy": 0.5
+    }
+   }
+  ]
+ }
+]

@@ -1,0 +1,20 @@
+[
+ {
+  "id": "story-2027-01-02-tw1",
+  "kind": "story",
+  "media": [
+   "stories/2027-01-02-tw1.jpg"
+  ],
+  "publish_at": "2027-01-02T17:15:00+00:00",
+  "title": "Extrait · Twisted Games"
+ },
+ {
+  "id": "story-2027-01-04-2",
+  "kind": "story",
+  "media": [
+   "stories/2027-01-04-2.jpg"
+  ],
+  "publish_at": "2027-01-04T14:00:00+00:00",
+  "title": "Extrait · Meditations"
+ }
+]
