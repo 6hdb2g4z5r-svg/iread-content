@@ -459,7 +459,8 @@ def story_cover_full(cover_path, title, author, tagline, out, kicker="Coup de c�
     shadow_paste(img, cv, ((SW - cv.width) // 2, 275), radius=6)
     y = 275 + cv.height + 40
     y = draw_block(d, SW // 2, y, title, "serif", 56, 600, INK, 940, max_lines=1)
-    y = draw_block(d, SW // 2, y + 4, author, "sans", 28, 400, MUTED, 920, max_lines=1)
+    # titre arabe (Amiri) : points et hampes descendent sous la boîte, laisser 30 px avant l'auteur (contrôle 28/12)
+    y = draw_block(d, SW // 2, y + (30 if lang == "ar" else 4), author, "sans", 28, 400, MUTED, 920, max_lines=1)
     if tagline:
         y = draw_block(d, SW // 2, y + 18, tagline, "serif-i", 32, 400, INK, 920, max_lines=2)
     by = pill(img, SW // 2, min(SH - 175, y + 60), cta)

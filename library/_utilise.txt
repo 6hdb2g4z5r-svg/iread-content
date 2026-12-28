@@ -559,3 +559,8 @@ photos/Can't Hurt Me/cant-hurt-me-page-1.jpg | 2027-01-09 | story-2027-01-09-2
 photos/PACK أرض زيكولا 2 و 3/zikola-ar-kie-pack-2.jpg | 2027-01-09 | post-2027-01-09-pack-zikola-ar
 visuels-verifies/LD-1.jpg | 2027-01-09 | story-2027-01-09-4
 photos/A Promised Land/a-promised-land-page-2.jpg | 2026-12-23 | post-2026-12-23-a-promised-land
+couvertures/al-wahsh.jpg | 2026-12-30 | story-2026-12-30-rt1
+couvertures/twisted-hate.jpg | 2026-12-31 | story-2026-12-31-tw1
+photos/Twisted Lies/twisted-lies-aesthetic-3.jpg | 2027-01-01 | story-2027-01-01-tw1
+photos/Twisted Lies/twisted-lies-aesthetic-4.jpg | 2027-01-08 | story-2027-01-08-4
+photos/أكتب حتى لا أصاب بالجنون - الجزء الثاني/aktub-hatta-la-2-kie-aesthetic-1.jpg | 2027-01-08 | story-2027-01-08-1

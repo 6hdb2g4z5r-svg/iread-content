@@ -1,0 +1,181 @@
+[
+ {
+  "id": "story-2026-12-29-rt1",
+  "kind": "story",
+  "publish_at": "2026-12-29T19:15:00+00:00",
+  "title": "Coup de cœur · أبابيل",
+  "slides": [
+   {
+    "fn": "story_cover_full",
+    "args": {
+     "cover_path": "couvertures/ababil.jpg",
+     "title": "أبابيل",
+     "author": "أحمد آل حمدان",
+     "tagline": "الحب هو التوأم اللطيف للموت",
+     "kicker": "اختيارنا",
+     "cta": "اطلبه عبر الرسائل",
+     "lang": "ar"
+    }
+   }
+  ]
+ },
+ {
+  "id": "story-2026-12-31-pr3",
+  "kind": "story",
+  "publish_at": "2026-12-31T19:15:00+00:00",
+  "title": "Coup de cœur · فكر تصبح غنيًا",
+  "slides": [
+   {
+    "fn": "story_cover_full",
+    "args": {
+     "cover_path": "couvertures/fakkir-tusbih-ghaniyyan.jpg",
+     "title": "فكر تصبح غنيًا",
+     "author": "نابليون هيل",
+     "tagline": "الكتاب الذي غيّر طريقة تفكير الملايين في النجاح والمال",
+     "kicker": "اختيارنا",
+     "cta": "اطلبه عبر الرسائل",
+     "lang": "ar"
+    }
+   }
+  ]
+ },
+ {
+  "id": "story-2027-01-01-pr3",
+  "kind": "story",
+  "publish_at": "2027-01-01T19:15:00+00:00",
+  "title": "Coup de cœur · أحببت وغدًا",
+  "slides": [
+   {
+    "fn": "story_cover_full",
+    "args": {
+     "cover_path": "couvertures/ahbabtu-waghdan.jpg",
+     "title": "أحببت وغدًا",
+     "author": "عماد رشاد عثمان",
+     "tagline": "لكل من خرج من علاقة مؤذية ويريد أن يفهم ويتعافى",
+     "kicker": "اختيارنا",
+     "cta": "اطلبه عبر الرسائل",
+     "lang": "ar"
+    }
+   }
+  ]
+ },
+ {
+  "id": "story-2026-12-30-rt1",
+  "kind": "story",
+  "publish_at": "2026-12-30T19:15:00+00:00",
+  "title": "الوحش الذي يسكنك يمكن أن يكون لطيفًا",
+  "slides": [
+   {
+    "fn": "story_cover_full",
+    "args": {
+     "cover_path": "couvertures/al-wahsh.jpg",
+     "title": "الوحش الذي يسكنك يمكن أن يكون لطيفًا",
+     "author": "إيناس سمير",
+     "tagline": "نصوص تساعدك على التصالح مع قلقك",
+     "kicker": "قراءة اليوم",
+     "cta": "اطلبه عبر الرسائل",
+     "lang": "ar"
+    }
+   }
+  ]
+ },
+ {
+  "id": "story-2026-12-31-tw1",
+  "kind": "story",
+  "publish_at": "2026-12-31T17:15:00+00:00",
+  "title": "Twisted Hate",
+  "slides": [
+   {
+    "fn": "story_cover_full",
+    "args": {
+     "cover_path": "couvertures/twisted-hate.jpg",
+     "title": "Twisted Hate",
+     "author": "Ana Huang",
+     "tagline": "He hates her... almost as much as he wants her.",
+     "kicker": "Read of the day",
+     "cta": "Order via DM",
+     "lang": "en"
+    }
+   }
+  ]
+ },
+ {
+  "id": "story-2027-01-01-tw1",
+  "kind": "story",
+  "publish_at": "2027-01-01T17:15:00+00:00",
+  "title": "Twisted Lies",
+  "slides": [
+   {
+    "fn": "story_photo",
+    "args": {
+     "photo_path": "photos/Twisted Lies/twisted-lies-aesthetic-3.jpg",
+     "title": "Twisted Lies",
+     "kicker": "Read of the day",
+     "cta": "Available on iread.ma",
+     "lang": "en"
+    }
+   }
+  ]
+ },
+ {
+  "id": "story-2027-01-08-4",
+  "kind": "story",
+  "publish_at": "2027-01-08T18:30:00+00:00",
+  "title": "Twisted Lies",
+  "slides": [
+   {
+    "fn": "story_photo",
+    "args": {
+     "photo_path": "photos/Twisted Lies/twisted-lies-aesthetic-4.jpg",
+     "title": "Twisted Lies",
+     "kicker": "Tonight's read",
+     "cta": "Available on iread.ma",
+     "lang": "en"
+    }
+   }
+  ]
+ },
+ {
+  "id": "story-2027-01-08-1",
+  "kind": "story",
+  "publish_at": "2027-01-08T10:00:00+00:00",
+  "title": "أكتب حتى لا أصاب بالجنون",
+  "slides": [
+   {
+    "fn": "story_photo",
+    "args": {
+     "photo_path": "photos/أكتب حتى لا أصاب بالجنون - الجزء الثاني/aktub-hatta-la-2-kie-aesthetic-1.jpg",
+     "title": "أكتب حتى لا أصاب بالجنون",
+     "kicker": "قراءة اليوم",
+     "cta": "متوفر على iread.ma",
+     "lang": "ar"
+    }
+   }
+  ]
+ },
+ {
+  "id": "story-2027-01-09-4",
+  "kind": "story",
+  "publish_at": "2027-01-09T18:30:00+00:00",
+  "title": "سلسلة رسائل · أدهم شرقاوي",
+  "slides": [
+   {
+    "fn": "story_pack",
+    "args": {
+     "cover_paths": [
+      "couvertures/rasail-min-al-nabi.jpg",
+      "couvertures/rasail-min-al-quran.jpg",
+      "couvertures/rasail-min-al-sahaba.jpg",
+      "couvertures/rasail-min-al-tabiin.jpg"
+     ],
+     "title": "سلسلة رسائل",
+     "sub": "أربعة كتب لأدهم شرقاوي، رسالة لكل قلب",
+     "lang": "ar",
+     "dark": false,
+     "kicker": "باقة",
+     "cta": "اطلبها عبر الرسائل أو على iread.ma"
+    }
+   }
+  ]
+ }
+]

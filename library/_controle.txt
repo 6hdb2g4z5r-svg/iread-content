@@ -270,3 +270,16 @@
 25/12 | reel #2194616 (04/01) شمس منتصف الليل | livre et légende conformes ; 1re image = page sans couverture, ni cover_url ni thumb_offset | signalé à Amine (thumb_offset ≈ 7000 ms)
 25/12 | reel #1787822 (26/12) الليالي البيضاء | 3e reel sur ce livre (15/11, 19/12) | signalé à Amine
 25/12 | 25–30/12, 01, 03, 04/01 | aucun post de pack ; 2 stories de packs par jour ; photos de packs restantes déjà refusées ou ratées | signalé à C
+2026-12-28 | post-2026-12-28-pack-twisted-promo | pack Twisted : Twisted Love en reel (09 et 11/12), Twisted Games posté le 07/11 (< 60 j) ; post de la promo demandée par Amine le 27/12 | gardé, signalé (fil Meta non relu : connecteur meta à reconnecter)
+2026-12-28 | story-2026-12-28-rt1 | 30 min après le post pack Twisted (19:15) | déplacée 19:45 → 20:00
+2026-12-28 | story-2026-12-31-pr2 | 15 min après le post Rire & rougir (21:25) | déplacée 21:40 → 22:10
+2026-12-28 | story-2026-12-28-pr2 / story-2026-12-29-pr2 | ثلاثية المال le même jour que la story الأب الغني (28/12) | heures échangées (21:40, 28 ↔ 29/12)
+2026-12-28 | story-2027-01-02-tw2 | pack Twisted le même jour que l'extrait Twisted Games (02/01) | déplacée au 03/01 21:40
+2026-12-28 | story-2026-12-29-rt1, story-2026-12-31-pr3, story-2027-01-01-pr3 | story_cover_full : titre arabe qui mord sur l'auteur | design.py (30 px en arabe) + refaites au même chemin
+2026-12-28 | story-2026-12-30-rt1 | ordinateur HP « ELITEBOOK » visible (marque) | refaite au même chemin : couverture du site (story_cover_full)
+2026-12-28 | story-2026-12-31-tw1 | couverture Twisted Hate coupée par le bord | refaite au même chemin : couverture du site
+2026-12-28 | story-2027-01-01-tw1 / story-2027-01-08-4 | même photo twisted-lies-aesthetic-1, coin de la couverture coupé | refaites : aesthetic-3 (01/01) et aesthetic-4 (08/01)
+2026-12-28 | story-2027-01-08-1 | même photo que la story du 02/11 | refaite : aktub-hatta-la-2-kie-aesthetic-1
+2026-12-28 | story-2027-01-09-4 | même visuel LD-1 que la story du 09/11 | refaite : story_pack Rasail (4 couvertures du site)
+2026-12-28 | post-2027-01-09-pack-zikola-ar | CTA « اطلبها » | → « اطلبه »
+2026-12-28 | reel #2540519 | King of Greed 10/01 : Kings of Sin en reel le 05/12, pack King of Greed déjà posté ; vidéo d'un autre compte (snowflake.reads) | signalé à Amine
