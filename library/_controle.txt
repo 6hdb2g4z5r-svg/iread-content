@@ -283,3 +283,8 @@
 2026-12-28 | story-2027-01-09-4 | même visuel LD-1 que la story du 09/11 | refaite : story_pack Rasail (4 couvertures du site)
 2026-12-28 | post-2027-01-09-pack-zikola-ar | CTA « اطلبها » | → « اطلبه »
 2026-12-28 | reel #2540519 | King of Greed 10/01 : Kings of Sin en reel le 05/12, pack King of Greed déjà posté ; vidéo d'un autre compte (snowflake.reads) | signalé à Amine
+2026-12-30 | post-2027-01-10-start-with-why | doublon : Start With Why posté le 16/11 (55 j au 10/01) | échangé avec post-2027-01-16-it-happened-one-summer (12:00) : Start With Why le 16/01 (61 j), It Happened One Summer le 10/01 (posté le 05/11, 66 j)
+2026-12-30 | post-2027-01-11-al-ayyam-allati-sata-ti | slide 1 : couverture coupée (bord droit et bas, aesthetic-5 recadrée en 4:5) | refaite : aesthetic-1 (livre entier)
+2026-12-30 | post-2027-01-12-tales-from-the-cafe | slide 1 : Before the Coffee Gets Cold (non vendu) visible, aucune autre photo avec la couverture entière ; slide 2 = capture d'ebook | retiré, photo demandée
+2026-12-30 | post-2027-01-12-pack-thrillers-psy-ar / post-2027-01-13-pack-kingdom-of-the-wicked-ar | CTA « اطلبها » | → « اطلبه »
+2026-12-30 | reel #2191267 (31/12) | légende Silent Patient / Housemaid / Never Lie… ; pack Thrillers psy AR (الخادمة, المريضة الصامتة) le 12/01 = mêmes œuvres en arabe | gardé, signalé

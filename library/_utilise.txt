@@ -574,7 +574,7 @@ photos/ألف شمس ساطعة/alf-shams-satia-page-2.jpg | 2027-01-10 | post-2
 photos/Powerless/powerless-lauren-roberts-aesthetic-1.jpg | 2027-01-10 | story-2027-01-10-4
 photos/PACK Marc Levy/marc-levy-kie-pack-hf-1.jpg | 2027-01-10 | post-2027-01-10-pack-marc-levy
 photos/L'Art subtil de s'en foutre/l-art-subtil-de-s-en-foutre-aesthetic-1.jpg | 2027-01-11 | story-2027-01-11-1
-photos/الأيام التي ستأتي/al-ayyam-allati-sata-ti-aesthetic-5.jpg | 2027-01-11 | post-2027-01-11-al-ayyam-allati-sata-ti
+photos/الأيام التي ستأتي/al-ayyam-allati-sata-ti-aesthetic-1.jpg | 2027-01-11 | post-2027-01-11-al-ayyam-allati-sata-ti
 photos/الأيام التي ستأتي/al-ayyam-allati-sata-ti-page-1.jpg | 2027-01-11 | post-2027-01-11-al-ayyam-allati-sata-ti
 photos/صاحب الظل الطويل/sahib-al-zill-al-tawil-page-1.jpg | 2027-01-11 | story-2027-01-11-2
 photos/The Cruel Prince/the-cruel-prince-aesthetic-1.jpg | 2027-01-11 | post-2027-01-11-the-cruel-prince
@@ -586,8 +586,6 @@ photos/Talk Like TED/talk-like-ted-aesthetic-1.jpg | 2027-01-12 | post-2027-01-1
 photos/Talk Like TED/talk-like-ted-page-4.jpg | 2027-01-12 | post-2027-01-12-talk-like-ted
 photos/Talk Like TED/talk-like-ted-page-6.jpg | 2027-01-12 | post-2027-01-12-talk-like-ted
 photos/The Song of Achilles/the-song-of-achilles-page-2.jpg | 2027-01-12 | story-2027-01-12-2
-photos/Tales from the Cafe/tales-from-the-cafe-aesthetic-3.jpg | 2027-01-12 | post-2027-01-12-tales-from-the-cafe
-photos/Tales from the Cafe/tales-from-the-cafe-page-2.jpg | 2027-01-12 | post-2027-01-12-tales-from-the-cafe
 photos/Part of Your World/part-of-your-world-aesthetic-2.jpg | 2027-01-12 | story-2027-01-12-4
 photos/PACK Thrillers psychologiques (arabe)/thrillers-psy-ar-kie-pack-hf-1.jpg | 2027-01-12 | post-2027-01-12-pack-thrillers-psy-ar
 photos/The First 90 Days/the-first-90-days-aesthetic-1.jpg | 2027-01-13 | story-2027-01-13-1
