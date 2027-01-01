@@ -620,3 +620,5 @@ photos/No Longer Human/no-longer-human-aesthetic-1-4x5.jpg | 2027-01-16 | post-2
 photos/No Longer Human/no-longer-human-page-2.jpg | 2027-01-16 | post-2027-01-16-no-longer-human
 photos/قنديشة: اللعنة المدفونة/qandisha-kie-aesthetic-1.jpg | 2027-01-16 | story-2027-01-16-4
 photos/PACK أحمد آل حمدان/al-hamdan-box-kie-pack-hf-2.jpg | 2027-01-16 | post-2027-01-16-pack-al-hamdan-box
+photos/PACK La Femme de ménage/femme-de-menage-kie-pack-4-couv.jpg | 2027-01-14 | post-2027-01-14-pack-femme-de-menage
+photos/The Stranger/the-stranger-page-3-redresse.jpg | 2027-01-14 | post-2027-01-14-the-stranger

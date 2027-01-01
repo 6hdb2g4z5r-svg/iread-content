@@ -992,9 +992,9 @@
    {
     "fn": "post_page",
     "args": {
-     "page_path": "photos/The Stranger/the-stranger-page-1.jpg",
+     "page_path": "photos/The Stranger/the-stranger-page-3-redresse.jpg",
      "box": [
-      0,
+      0.07,
       0,
       1,
       1
@@ -1031,7 +1031,7 @@
    {
     "fn": "post_photo",
     "args": {
-     "photo_path": "photos/PACK La Femme de ménage/femme-de-menage-kie-pack-2.jpg",
+     "photo_path": "photos/PACK La Femme de ménage/femme-de-menage-kie-pack-4-couv.jpg",
      "cy": 0.5
     }
    }

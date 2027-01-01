@@ -288,3 +288,9 @@
 2026-12-30 | post-2027-01-12-tales-from-the-cafe | slide 1 : Before the Coffee Gets Cold (non vendu) visible, aucune autre photo avec la couverture entière ; slide 2 = capture d'ebook | retiré, photo demandée
 2026-12-30 | post-2027-01-12-pack-thrillers-psy-ar / post-2027-01-13-pack-kingdom-of-the-wicked-ar | CTA « اطلبها » | → « اطلبه »
 2026-12-30 | reel #2191267 (31/12) | légende Silent Patient / Housemaid / Never Lie… ; pack Thrillers psy AR (الخادمة, المريضة الصامتة) le 12/01 = mêmes œuvres en arabe | gardé, signalé
+2027-01-01 | post-2027-01-06-november-9 | doublon : November 9 cité dans la liste du reel du 31/12 (Thrillers and Twists) | retiré de schedule.json
+2027-01-01 | post-2027-01-13-pack-kingdom-of-the-wicked-ar | doublon : même trilogie en reel le 17/11 (57 j au 13/01) | heures échangées avec post-2027-01-16-pack-al-hamdan-box : Kingdom of the Wicked le 16/01 21:25 (60 j), pack أحمد آل حمدان le 13/01 21:25 (أبابيل en reel le 06/11, 68 j)
+2027-01-01 | post-2027-01-14-the-stranger | slide 2 = capture d'ebook (page-1), pas une vraie page photographiée | refaite au même chemin : the-stranger-page-3-redresse (vraie page surlignée) ; slide 1 gardée (ruban sur le bord gauche, titre et auteur lisibles)
+2027-01-01 | post-2027-01-14-pack-femme-de-menage | photo KIE déjà publiée le 03/11 (même image) + 1er titre caché, textes de couverture inventés | 2 générations KIE (pack-3 raté, pack-4 bon cadrage) ; vraies couvertures du site collées sur pack-4 (pack-4-couv) ; refaite au même chemin
+2027-01-01 | reels #2192606, #2192607, #2194615, #2194616, #2194617, #2214019, #2472254, #2472255/#2540518, #2540519 | problèmes déjà signalés (21/12 à 28/12), toujours non corrigés ; Never Lie aussi dans la liste du reel du 31/12 | re-signalés à Amine
+2027-01-01 | 01, 03, 04, 08/01 | aucun post de pack ; 2 stories de packs seulement la plupart des jours | signalé (déjà connu)
